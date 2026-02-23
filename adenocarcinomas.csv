@@ -1,0 +1,2466 @@
+Patient,CenterCode,Source Site,CancerType,Organ
+A3EJ,AJ,International Genomics Conosrtium,Uterine Corpus Endometrial Carcinoma,Uterine
+7725,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A0JJ,AO,MSKCC,Breast invasive carcinoma,Breast
+A24T,AR,Mayo,Breast invasive carcinoma,Breast
+A22G,E9,Asterand,Breast invasive carcinoma,Breast
+5739,CH,Indivumed,Prostate adenocarcinoma,Prostate
+6522,D7,Greater Poland Cancer Center,Stomach adenocarcinoma,Stomach
+A259,A2,Walter Reed,Breast invasive carcinoma,Breast
+A2ON,EY,University of North Carolina,Uterine Corpus Endometrial Carcinoma,Uterine
+7536,78,Prince Charles Hospital,Lung adenocarcinoma,Lung
+A8PB,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+A7ZE,R5,MD Anderson Cancer Center,Stomach adenocarcinoma,Stomach
+A1DO,AP,MSKCC,Uterine Corpus Endometrial Carcinoma,Uterine
+A744,QS,Candler,Uterine Corpus Endometrial Carcinoma,Uterine
+A8PO,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+A8MK,V1,University of California San Francisco,Prostate adenocarcinoma,Prostate
+8604,HU,National Cancer Center Korea,Stomach adenocarcinoma,Stomach
+A9L0,ZG,University Medical Center Hamburg-Eppendorf,Prostate adenocarcinoma,Prostate
+A5YO,LL,Candler,Breast invasive carcinoma,Breast
+A1N5,E9,Asterand,Breast invasive carcinoma,Breast
+8262,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+A88I,VN,NCI Urologic Oncology Branch,Prostate adenocarcinoma,Prostate
+A2D2,FI,Washington University,Uterine Corpus Endometrial Carcinoma,Uterine
+A9S0,G9,Roswell Park,Prostate adenocarcinoma,Prostate
+A0T6,A2,Walter Reed,Breast invasive carcinoma,Breast
+A2BK,AC,International Genomics Consortium,Breast invasive carcinoma,Breast
+A3AY,EO,University Health Network,Uterine Corpus Endometrial Carcinoma,Uterine
+A13E,A7,Christiana Healthcare,Breast invasive carcinoma,Breast
+A3FC,B5,Duke,Uterine Corpus Endometrial Carcinoma,Uterine
+A22A,E9,Asterand,Breast invasive carcinoma,Breast
+A8FP,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+7318,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A471,62,Thoraxklinik at University Hospital Heidelberg,Lung adenocarcinoma,Lung
+A6W4,BK,Christiana Healthcare,Uterine Corpus Endometrial Carcinoma,Uterine
+A9ZI,V1,University of California San Francisco,Prostate adenocarcinoma,Prostate
+AA14,S3,Albert Einstein Medical Center,Breast invasive carcinoma,Breast
+A4E0,GM,MD Anderson,Breast invasive carcinoma,Breast
+5517,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A11Y,B5,Duke,Uterine Corpus Endometrial Carcinoma,Uterine
+A4JF,86,Asterand,Lung adenocarcinoma,Lung
+6778,44,Christiana Healthcare,Lung adenocarcinoma,Lung
+A52J,O1,Washington University - CALGB,Lung adenocarcinoma,Lung
+A2HH,AX,Gynecologic Oncology Group,Uterine Corpus Endometrial Carcinoma,Uterine
+A8SH,YL,PROCURE Biobank,Prostate adenocarcinoma,Prostate
+8579,D7,Greater Poland Cancer Center,Stomach adenocarcinoma,Stomach
+A46V,62,Thoraxklinik at University Hospital Heidelberg,Lung adenocarcinoma,Lung
+8198,J4,ABS - Lahey Clinic,Prostate adenocarcinoma,Prostate
+A2IU,B6,Duke,Breast invasive carcinoma,Breast
+A3YX,JL,ABS - Research Metrics Pakistan,Breast invasive carcinoma,Breast
+8499,91,ABS - IUPUI,Lung adenocarcinoma,Lung
+A50W,L9,Candler,Lung adenocarcinoma,Lung
+A16R,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+A3NH,AJ,International Genomics Conosrtium,Uterine Corpus Endometrial Carcinoma,Uterine
+A5YQ,QS,Candler,Uterine Corpus Endometrial Carcinoma,Uterine
+A1IY,EW,University of Miami,Breast invasive carcinoma,Breast
+8462,IN,University of Pittsburgh,Stomach adenocarcinoma,Stomach
+A4BC,91,ABS - IUPUI,Lung adenocarcinoma,Lung
+A6DY,KK,MD Anderson Cancer Center,Prostate adenocarcinoma,Prostate
+A76W,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+AB47,3M,University of Kansas Medical Center,Stomach adenocarcinoma,Stomach
+A23M,AJ,International Genomics Conosrtium,Uterine Corpus Endometrial Carcinoma,Uterine
+7794,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A0SK,A1,UCSF,Breast invasive carcinoma,Breast
+A3BK,AJ,International Genomics Conosrtium,Uterine Corpus Endometrial Carcinoma,Uterine
+8365,BR,Asterand,Stomach adenocarcinoma,Stomach
+A54Y,E9,Asterand,Breast invasive carcinoma,Breast
+A17F,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+A5ZV,A7,Christiana Healthcare,Breast invasive carcinoma,Breast
+7749,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+8099,FP,International Genomics Consortium,Stomach adenocarcinoma,Stomach
+AAQV,49,Johns Hopkins,Lung adenocarcinoma,Lung
+7210,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+A0WT,B6,Duke,Breast invasive carcinoma,Breast
+7547,97,Washington University - NYU,Lung adenocarcinoma,Lung
+A0YV,BG,University of Pittsburgh,Uterine Corpus Endometrial Carcinoma,Uterine
+A2QH,AC,International Genomics Consortium,Breast invasive carcinoma,Breast
+A914,PG,Montefiore Medical Center,Uterine Corpus Endometrial Carcinoma,Uterine
+7660,44,Christiana Healthcare,Lung adenocarcinoma,Lung
+7153,78,Prince Charles Hospital,Lung adenocarcinoma,Lung
+8676,BR,Asterand,Stomach adenocarcinoma,Stomach
+8614,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A1II,E2,Roswell Park,Breast invasive carcinoma,Breast
+A16O,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+A11F,B5,Duke,Uterine Corpus Endometrial Carcinoma,Uterine
+A7NM,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A4SU,44,Christiana Healthcare,Lung adenocarcinoma,Lung
+6840,91,ABS - IUPUI,Lung adenocarcinoma,Lung
+A0JA,AO,MSKCC,Breast invasive carcinoma,Breast
+A1OJ,A5,Cedars Sinai,Uterine Corpus Endometrial Carcinoma,Uterine
+A2D0,FI,Washington University,Uterine Corpus Endometrial Carcinoma,Uterine
+A14U,E2,Roswell Park,Breast invasive carcinoma,Breast
+A22B,E9,Asterand,Breast invasive carcinoma,Breast
+A0YG,A2,Walter Reed,Breast invasive carcinoma,Breast
+A1RB,E9,Asterand,Breast invasive carcinoma,Breast
+8256,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+A8QY,ZG,University Medical Center Hamburg-Eppendorf,Prostate adenocarcinoma,Prostate
+A87J,VP,Washington University,Prostate adenocarcinoma,Prostate
+7154,78,Prince Charles Hospital,Lung adenocarcinoma,Lung
+7821,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+A6F0,D7,Greater Poland Cancer Center,Stomach adenocarcinoma,Stomach
+AA6G,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+8286,BR,Asterand,Stomach adenocarcinoma,Stomach
+7958,BR,Asterand,Stomach adenocarcinoma,Stomach
+A3KU,EO,University Health Network,Uterine Corpus Endometrial Carcinoma,Uterine
+A1P1,EW,University of Miami,Breast invasive carcinoma,Breast
+A1LL,E2,Roswell Park,Breast invasive carcinoma,Breast
+A46R,62,Thoraxklinik at University Hospital Heidelberg,Lung adenocarcinoma,Lung
+1679,64,Fox Chase,Lung adenocarcinoma,Lung
+A2C9,GI,ABS - IUPUI,Breast invasive carcinoma,Breast
+A5RX,OL,University of Chicago,Breast invasive carcinoma,Breast
+A13H,A7,Christiana Healthcare,Breast invasive carcinoma,Breast
+A1QZ,E9,Asterand,Breast invasive carcinoma,Breast
+A27H,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+A1Y5,EO,University Health Network,Uterine Corpus Endometrial Carcinoma,Uterine
+A6F2,D7,Greater Poland Cancer Center,Stomach adenocarcinoma,Stomach
+A1PG,EW,University of Miami,Breast invasive carcinoma,Breast
+A9OF,V1,University of California San Francisco,Prostate adenocarcinoma,Prostate
+5801,CD,ILSBio,Stomach adenocarcinoma,Stomach
+A440,LL,Candler,Breast invasive carcinoma,Breast
+A8HR,C8,ILSBio,Breast invasive carcinoma,Breast
+A4J8,BR,Asterand,Stomach adenocarcinoma,Stomach
+A2HJ,AX,Gynecologic Oncology Group,Uterine Corpus Endometrial Carcinoma,Uterine
+A3YJ,AC,International Genomics Consortium,Breast invasive carcinoma,Breast
+A4TK,MP,Washington University - Mayo Clinic,Lung adenocarcinoma,Lung
+A46Y,62,Thoraxklinik at University Hospital Heidelberg,Lung adenocarcinoma,Lung
+A91K,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+A0U4,AR,Mayo,Breast invasive carcinoma,Breast
+A1FW,A2,Walter Reed,Breast invasive carcinoma,Breast
+7980,69,Washington University - Cleveland Clinic,Lung adenocarcinoma,Lung
+A04R,A2,Walter Reed,Breast invasive carcinoma,Breast
+7788,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A1B6,E2,Roswell Park,Breast invasive carcinoma,Breast
+A1NO,DI,MD Anderson,Uterine Corpus Endometrial Carcinoma,Uterine
+A3B0,EO,University Health Network,Uterine Corpus Endometrial Carcinoma,Uterine
+8265,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+A6HD,FC,Asterand,Prostate adenocarcinoma,Prostate
+8621,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+8671,86,Asterand,Lung adenocarcinoma,Lung
+A0WA,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A67T,J4,ABS - Lahey Clinic,Prostate adenocarcinoma,Prostate
+A1JT,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+7735,FP,International Genomics Consortium,Stomach adenocarcinoma,Stomach
+A76X,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+A42T,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A214,EY,University of North Carolina,Uterine Corpus Endometrial Carcinoma,Uterine
+A3DX,E2,Roswell Park,Breast invasive carcinoma,Breast
+A6EY,D7,Greater Poland Cancer Center,Stomach adenocarcinoma,Stomach
+A46O,62,Thoraxklinik at University Hospital Heidelberg,Lung adenocarcinoma,Lung
+A2QI,AC,International Genomics Consortium,Breast invasive carcinoma,Breast
+7747,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+A8DT,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+A9LB,ZG,University Medical Center Hamburg-Eppendorf,Prostate adenocarcinoma,Prostate
+A2K5,A5,Cedars Sinai,Uterine Corpus Endometrial Carcinoma,Uterine
+A1CF,AX,Gynecologic Oncology Group,Uterine Corpus Endometrial Carcinoma,Uterine
+6985,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+7150,78,Prince Charles Hospital,Lung adenocarcinoma,Lung
+A17K,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+A3Z6,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+A1KT,AO,MSKCC,Breast invasive carcinoma,Breast
+A3FB,B5,Duke,Uterine Corpus Endometrial Carcinoma,Uterine
+A1HL,C8,ILSBio,Breast invasive carcinoma,Breast
+AAVI,JU,BLN - Baylor,Uterine Corpus Endometrial Carcinoma,Uterine
+A4SW,MP,Washington University - Mayo Clinic,Lung adenocarcinoma,Lung
+8094,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A916,PG,Montefiore Medical Center,Uterine Corpus Endometrial Carcinoma,Uterine
+A8KQ,X4,Institute for Medical Research,Prostate adenocarcinoma,Prostate
+7499,73,Roswell Park,Lung adenocarcinoma,Lung
+5942,50,University of Pittsburgh,Lung adenocarcinoma,Lung
+A1H2,AQ,UNC,Breast invasive carcinoma,Breast
+A25D,A2,Walter Reed,Breast invasive carcinoma,Breast
+A8PX,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+6148,44,Christiana Healthcare,Lung adenocarcinoma,Lung
+6370,G9,Roswell Park,Prostate adenocarcinoma,Prostate
+A1DQ,AP,MSKCC,Uterine Corpus Endometrial Carcinoma,Uterine
+6364,G9,Roswell Park,Prostate adenocarcinoma,Prostate
+A2OB,HN,Ontario Institute for Cancer Research (OICR),Breast invasive carcinoma,Breast
+A66J,OL,University of Chicago,Breast invasive carcinoma,Breast
+A6R8,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+7813,53,University of Miami,Lung adenocarcinoma,Lung
+A88K,VN,NCI Urologic Oncology Branch,Prostate adenocarcinoma,Prostate
+5762,CH,Indivumed,Prostate adenocarcinoma,Prostate
+6566,BR,Asterand,Stomach adenocarcinoma,Stomach
+A2NL,HN,Ontario Institute for Cancer Research (OICR),Breast invasive carcinoma,Breast
+A2D4,FI,Washington University,Uterine Corpus Endometrial Carcinoma,Uterine
+A4GC,HU,National Cancer Center Korea,Stomach adenocarcinoma,Stomach
+A08O,A8,Indivumed,Breast invasive carcinoma,Breast
+6874,F1,UNC,Stomach adenocarcinoma,Stomach
+7978,69,Washington University - Cleveland Clinic,Lung adenocarcinoma,Lung
+A1XV,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+A8PK,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+A23O,AJ,International Genomics Conosrtium,Uterine Corpus Endometrial Carcinoma,Uterine
+AAZ6,UL,Boston Medical Center,Breast invasive carcinoma,Breast
+7149,78,Prince Charles Hospital,Lung adenocarcinoma,Lung
+A275,C8,ILSBio,Breast invasive carcinoma,Breast
+7209,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+A6AP,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+A9LY,ZG,University Medical Center Hamburg-Eppendorf,Prostate adenocarcinoma,Prostate
+A108,E2,Roswell Park,Breast invasive carcinoma,Breast
+A23C,AC,International Genomics Consortium,Breast invasive carcinoma,Breast
+A3OJ,AJ,International Genomics Conosrtium,Uterine Corpus Endometrial Carcinoma,Uterine
+A12G,AO,MSKCC,Breast invasive carcinoma,Breast
+A3W6,AC,International Genomics Consortium,Breast invasive carcinoma,Breast
+A2KS,DF,Ontario Institute for Cancer Research,Uterine Corpus Endometrial Carcinoma,Uterine
+7146,78,Prince Charles Hospital,Lung adenocarcinoma,Lung
+7786,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A66N,OL,University of Chicago,Breast invasive carcinoma,Breast
+8505,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A6ZF,S3,Albert Einstein Medical Center,Breast invasive carcinoma,Breast
+6519,D7,Greater Poland Cancer Center,Stomach adenocarcinoma,Stomach
+5816,B7,Cureline,Stomach adenocarcinoma,Stomach
+A23N,AJ,International Genomics Conosrtium,Uterine Corpus Endometrial Carcinoma,Uterine
+4417,05,Indivumed,Lung adenocarcinoma,Lung
+A3G6,AX,Gynecologic Oncology Group,Uterine Corpus Endometrial Carcinoma,Uterine
+A7WJ,A5,Cedars Sinai,Uterine Corpus Endometrial Carcinoma,Uterine
+A2H2,AX,Gynecologic Oncology Group,Uterine Corpus Endometrial Carcinoma,Uterine
+A0E1,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+AARQ,49,Johns Hopkins,Lung adenocarcinoma,Lung
+A48Y,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A1IU,E2,Roswell Park,Breast invasive carcinoma,Breast
+A4E5,L4,Gundersen Lutheran Health System,Lung adenocarcinoma,Lung
+A6IN,QU,Harvard Beth Israel,Prostate adenocarcinoma,Prostate
+A1GX,EY,University of North Carolina,Uterine Corpus Endometrial Carcinoma,Uterine
+A03M,AO,MSKCC,Breast invasive carcinoma,Breast
+A2QY,DI,MD Anderson,Uterine Corpus Endometrial Carcinoma,Uterine
+A3OK,AJ,International Genomics Conosrtium,Uterine Corpus Endometrial Carcinoma,Uterine
+A11P,B5,Duke,Uterine Corpus Endometrial Carcinoma,Uterine
+A4VN,95,Washington University - Emory,Lung adenocarcinoma,Lung
+A3K1,AP,MSKCC,Uterine Corpus Endometrial Carcinoma,Uterine
+A26X,C8,ILSBio,Breast invasive carcinoma,Breast
+A3KW,EO,University Health Network,Uterine Corpus Endometrial Carcinoma,Uterine
+A1FG,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+AA11,S3,Albert Einstein Medical Center,Breast invasive carcinoma,Breast
+A5QP,AR,Mayo,Breast invasive carcinoma,Breast
+A0TX,AR,Mayo,Breast invasive carcinoma,Breast
+A0D9,A7,Christiana Healthcare,Breast invasive carcinoma,Breast
+8474,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+5502,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+6457,BR,Asterand,Stomach adenocarcinoma,Stomach
+5126,75,Ontario Institute for Cancer Research (OICR),Lung adenocarcinoma,Lung
+A0JC,AO,MSKCC,Breast invasive carcinoma,Breast
+4427,05,Indivumed,Lung adenocarcinoma,Lung
+A4YF,NJ,Washington University - Rush University,Lung adenocarcinoma,Lung
+AA64,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+6562,86,Asterand,Lung adenocarcinoma,Lung
+A1FV,A2,Walter Reed,Breast invasive carcinoma,Breast
+A4BF,FP,International Genomics Consortium,Stomach adenocarcinoma,Stomach
+A92E,4E,Molecular Response,Uterine Corpus Endometrial Carcinoma,Uterine
+A4M6,97,Washington University - NYU,Lung adenocarcinoma,Lung
+8570,D7,Greater Poland Cancer Center,Stomach adenocarcinoma,Stomach
+A0ST,A2,Walter Reed,Breast invasive carcinoma,Breast
+6215,67,St Joseph's Medical Center (MD),Lung adenocarcinoma,Lung
+A2DH,GM,MD Anderson,Breast invasive carcinoma,Breast
+A0SE,A1,UCSF,Breast invasive carcinoma,Breast
+A7W5,LD,Hartford Hospital,Breast invasive carcinoma,Breast
+6367,G9,Roswell Park,Prostate adenocarcinoma,Prostate
+6803,BR,Asterand,Stomach adenocarcinoma,Stomach
+A209,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+7781,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A46D,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A8LV,PL,Institute of Human Virology Nigeria,Breast invasive carcinoma,Breast
+6969,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A8MV,RD,Peter MacCallum Cancer Center,Stomach adenocarcinoma,Stomach
+5722,CG,Indivumed,Stomach adenocarcinoma,Stomach
+A443,L9,Candler,Lung adenocarcinoma,Lung
+A0UL,BS,University of Hawaii,Uterine Corpus Endometrial Carcinoma,Uterine
+A5YS,QF,BLN - Baylor,Uterine Corpus Endometrial Carcinoma,Uterine
+6333,G9,Roswell Park,Prostate adenocarcinoma,Prostate
+7740,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+A1MY,B5,Duke,Uterine Corpus Endometrial Carcinoma,Uterine
+A8PD,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+A8SC,YL,PROCURE Biobank,Prostate adenocarcinoma,Prostate
+4112,44,Christiana Healthcare,Lung adenocarcinoma,Lung
+A8P2,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+6979,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A1LX,E6,Roswell Park,Uterine Corpus Endometrial Carcinoma,Uterine
+A03L,AO,MSKCC,Breast invasive carcinoma,Breast
+6377,G9,Roswell Park,Prostate adenocarcinoma,Prostate
+5068,50,University of Pittsburgh,Lung adenocarcinoma,Lung
+A0BZ,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A1FB,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A0JX,B5,Duke,Uterine Corpus Endometrial Carcinoma,Uterine
+A8G0,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+7535,78,Prince Charles Hospital,Lung adenocarcinoma,Lung
+7132,HF,Ontario Institute for Cancer Research (OICR),Stomach adenocarcinoma,Stomach
+AAYF,2A,Memorial Sloan Kettering Cancer Center,Prostate adenocarcinoma,Prostate
+A5DW,AJ,International Genomics Conosrtium,Uterine Corpus Endometrial Carcinoma,Uterine
+A62Y,AC,International Genomics Consortium,Breast invasive carcinoma,Breast
+7806,IN,University of Pittsburgh,Stomach adenocarcinoma,Stomach
+A548,EY,University of North Carolina,Uterine Corpus Endometrial Carcinoma,Uterine
+7160,78,Prince Charles Hospital,Lung adenocarcinoma,Lung
+A4YT,D7,Greater Poland Cancer Center,Stomach adenocarcinoma,Stomach
+A1F8,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+8532,CD,ILSBio,Stomach adenocarcinoma,Stomach
+A3QX,EY,University of North Carolina,Uterine Corpus Endometrial Carcinoma,Uterine
+AA6A,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+7025,75,Ontario Institute for Cancer Research (OICR),Lung adenocarcinoma,Lung
+A6E3,KK,MD Anderson Cancer Center,Prostate adenocarcinoma,Prostate
+7039,95,Washington University - Emory,Lung adenocarcinoma,Lung
+8205,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A5YP,LL,Candler,Breast invasive carcinoma,Breast
+A5IP,L9,Candler,Lung adenocarcinoma,Lung
+6642,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A27W,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+7785,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A6RI,IN,University of Pittsburgh,Stomach adenocarcinoma,Stomach
+A126,AO,MSKCC,Breast invasive carcinoma,Breast
+A1F6,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A0RN,B6,Duke,Breast invasive carcinoma,Breast
+A46F,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A65G,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A0BC,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A1XR,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+A491,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A93V,4B,Mary Bird Perkins Cancer Center - Our Lady of the Lake,Lung adenocarcinoma,Lung
+A28Q,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A6HY,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+A4GP,HU,National Cancer Center Korea,Stomach adenocarcinoma,Stomach
+A16X,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+A6SC,EW,University of Miami,Breast invasive carcinoma,Breast
+6145,44,Christiana Healthcare,Lung adenocarcinoma,Lung
+A1JJ,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+A91A,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+A0XU,AN,Cureline,Breast invasive carcinoma,Breast
+A1LK,E2,Roswell Park,Breast invasive carcinoma,Breast
+6336,G9,Roswell Park,Prostate adenocarcinoma,Prostate
+A4TF,MP,Washington University - Mayo Clinic,Lung adenocarcinoma,Lung
+A91D,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+6342,G9,Roswell Park,Prostate adenocarcinoma,Prostate
+A91N,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+A8N2,RD,Peter MacCallum Cancer Center,Stomach adenocarcinoma,Stomach
+5737,CH,Indivumed,Prostate adenocarcinoma,Prostate
+A1IZ,EW,University of Miami,Breast invasive carcinoma,Breast
+A9Q8,5S,Holy Cross,Uterine Corpus Endometrial Carcinoma,Uterine
+6338,G9,Roswell Park,Prostate adenocarcinoma,Prostate
+A632,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+A8I5,KK,MD Anderson Cancer Center,Prostate adenocarcinoma,Prostate
+A83G,XJ,University of Kansas,Prostate adenocarcinoma,Prostate
+A8ZI,WW,Wake Forest University,Prostate adenocarcinoma,Prostate
+6458,BR,Asterand,Stomach adenocarcinoma,Stomach
+A4G2,HU,National Cancer Center Korea,Stomach adenocarcinoma,Stomach
+A8FU,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A8FY,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A250,AR,Mayo,Breast invasive carcinoma,Breast
+7271,38,UNC,Lung adenocarcinoma,Lung
+A1FL,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+8076,86,Asterand,Lung adenocarcinoma,Lung
+A1P0,EW,University of Miami,Breast invasive carcinoma,Breast
+8592,BR,Asterand,Stomach adenocarcinoma,Stomach
+6205,75,Ontario Institute for Cancer Research (OICR),Lung adenocarcinoma,Lung
+4437,CG,Indivumed,Stomach adenocarcinoma,Stomach
+7155,78,Prince Charles Hospital,Lung adenocarcinoma,Lung
+8585,86,Asterand,Lung adenocarcinoma,Lung
+A1N3,E9,Asterand,Breast invasive carcinoma,Breast
+7744,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+A4IU,BR,Asterand,Stomach adenocarcinoma,Stomach
+A86G,W8,Greenville Health System,Breast invasive carcinoma,Breast
+A5D6,OL,University of Chicago,Breast invasive carcinoma,Breast
+A3TW,AJ,International Genomics Conosrtium,Uterine Corpus Endometrial Carcinoma,Uterine
+A6G3,J4,ABS - Lahey Clinic,Prostate adenocarcinoma,Prostate
+A0RU,B6,Duke,Breast invasive carcinoma,Breast
+A0YI,A2,Walter Reed,Breast invasive carcinoma,Breast
+A8MG,V1,University of California San Francisco,Prostate adenocarcinoma,Prostate
+8528,CD,ILSBio,Stomach adenocarcinoma,Stomach
+5425,05,Indivumed,Lung adenocarcinoma,Lung
+A6AO,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+A52C,J9,Melbourne Health,Prostate adenocarcinoma,Prostate
+A203,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A1ND,E9,Asterand,Breast invasive carcinoma,Breast
+A1R5,E9,Asterand,Breast invasive carcinoma,Breast
+A0SX,A2,Walter Reed,Breast invasive carcinoma,Breast
+A15I,E2,Roswell Park,Breast invasive carcinoma,Breast
+A2OO,EY,University of North Carolina,Uterine Corpus Endometrial Carcinoma,Uterine
+4425,05,Indivumed,Lung adenocarcinoma,Lung
+A273,C8,ILSBio,Breast invasive carcinoma,Breast
+AARO,49,Johns Hopkins,Lung adenocarcinoma,Lung
+A0TR,AR,Mayo,Breast invasive carcinoma,Breast
+6802,BR,Asterand,Stomach adenocarcinoma,Stomach
+A2D5,FI,Washington University,Uterine Corpus Endometrial Carcinoma,Uterine
+A5J0,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+AB46,3M,University of Kansas Medical Center,Stomach adenocarcinoma,Stomach
+8097,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A492,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A8SR,YL,PROCURE Biobank,Prostate adenocarcinoma,Prostate
+A160,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+A8HP,C8,ILSBio,Breast invasive carcinoma,Breast
+A4P7,86,Asterand,Lung adenocarcinoma,Lung
+A2C8,GI,ABS - IUPUI,Breast invasive carcinoma,Breast
+A4H2,HU,National Cancer Center Korea,Stomach adenocarcinoma,Stomach
+6828,91,ABS - IUPUI,Lung adenocarcinoma,Lung
+8469,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A925,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+A4H0,HU,National Cancer Center Korea,Stomach adenocarcinoma,Stomach
+A3L3,EY,University of North Carolina,Uterine Corpus Endometrial Carcinoma,Uterine
+5788,CH,Indivumed,Prostate adenocarcinoma,Prostate
+A73X,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+A2OM,EY,University of North Carolina,Uterine Corpus Endometrial Carcinoma,Uterine
+A6VX,A7,Christiana Healthcare,Breast invasive carcinoma,Breast
+7315,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+5504,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A0H6,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A2K2,A5,Cedars Sinai,Uterine Corpus Endometrial Carcinoma,Uterine
+A494,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+7736,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+8278,86,Asterand,Lung adenocarcinoma,Lung
+A66L,OL,University of Chicago,Breast invasive carcinoma,Breast
+A2FE,AC,International Genomics Consortium,Breast invasive carcinoma,Breast
+A5YT,QF,BLN - Baylor,Uterine Corpus Endometrial Carcinoma,Uterine
+5147,75,Ontario Institute for Cancer Research (OICR),Lung adenocarcinoma,Lung
+8572,D7,Greater Poland Cancer Center,Stomach adenocarcinoma,Stomach
+A11W,B5,Duke,Uterine Corpus Endometrial Carcinoma,Uterine
+A161,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+A1PO,AW,Cureline,Uterine Corpus Endometrial Carcinoma,Uterine
+A0V7,BS,University of Hawaii,Uterine Corpus Endometrial Carcinoma,Uterine
+7134,HF,Ontario Institute for Cancer Research (OICR),Stomach adenocarcinoma,Stomach
+A1CJ,AX,Gynecologic Oncology Group,Uterine Corpus Endometrial Carcinoma,Uterine
+A2HG,AX,Gynecologic Oncology Group,Uterine Corpus Endometrial Carcinoma,Uterine
+A0B5,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A1FH,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A4T9,MP,Washington University - Mayo Clinic,Lung adenocarcinoma,Lung
+7938,97,Washington University - NYU,Lung adenocarcinoma,Lung
+A55A,NJ,Washington University - Rush University,Lung adenocarcinoma,Lung
+A11Z,B5,Duke,Uterine Corpus Endometrial Carcinoma,Uterine
+A28O,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A1B4,E2,Roswell Park,Breast invasive carcinoma,Breast
+A3WQ,K6,ABS - Lahey Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+A1C8,AX,Gynecologic Oncology Group,Uterine Corpus Endometrial Carcinoma,Uterine
+A6SB,EW,University of Miami,Breast invasive carcinoma,Breast
+A0RL,B6,Duke,Breast invasive carcinoma,Breast
+6978,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+6983,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A6RC,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A1LB,E2,Roswell Park,Breast invasive carcinoma,Breast
+4384,05,Indivumed,Lung adenocarcinoma,Lung
+AAIV,XK,Mayo Clinic Arizona,Prostate adenocarcinoma,Prostate
+A1AM,AR,Mayo,Breast invasive carcinoma,Breast
+8506,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A8FZ,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A1JN,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+A4GU,HU,National Cancer Center Korea,Stomach adenocarcinoma,Stomach
+7573,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+7162,78,Prince Charles Hospital,Lung adenocarcinoma,Lung
+8364,BR,Asterand,Stomach adenocarcinoma,Stomach
+A83J,J4,ABS - Lahey Clinic,Prostate adenocarcinoma,Prostate
+A472,62,Thoraxklinik at University Hospital Heidelberg,Lung adenocarcinoma,Lung
+7519,G9,Roswell Park,Prostate adenocarcinoma,Prostate
+A256,AR,Mayo,Breast invasive carcinoma,Breast
+A4CR,BR,Asterand,Stomach adenocarcinoma,Stomach
+4512,49,Johns Hopkins,Lung adenocarcinoma,Lung
+A22Y,EO,University Health Network,Uterine Corpus Endometrial Carcinoma,Uterine
+A5ZW,A7,Christiana Healthcare,Breast invasive carcinoma,Breast
+A1RD,E9,Asterand,Breast invasive carcinoma,Breast
+5066,50,University of Pittsburgh,Lung adenocarcinoma,Lung
+7792,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A0GG,A5,Cedars Sinai,Uterine Corpus Endometrial Carcinoma,Uterine
+A1E3,AP,MSKCC,Uterine Corpus Endometrial Carcinoma,Uterine
+A2FK,AC,International Genomics Consortium,Breast invasive carcinoma,Breast
+A22H,E9,Asterand,Breast invasive carcinoma,Breast
+A3KD,A2,Walter Reed,Breast invasive carcinoma,Breast
+A2F4,FI,Washington University,Uterine Corpus Endometrial Carcinoma,Uterine
+A0T0,A2,Walter Reed,Breast invasive carcinoma,Breast
+A87E,VP,Washington University,Prostate adenocarcinoma,Prostate
+A1HK,C8,ILSBio,Breast invasive carcinoma,Breast
+A1L9,E2,Roswell Park,Breast invasive carcinoma,Breast
+7662,44,Christiana Healthcare,Lung adenocarcinoma,Lung
+AB3J,A5,Cedars Sinai,Uterine Corpus Endometrial Carcinoma,Uterine
+A163,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+A4MH,CD,ILSBio,Stomach adenocarcinoma,Stomach
+A8HK,YL,PROCURE Biobank,Prostate adenocarcinoma,Prostate
+A6E5,KK,MD Anderson Cancer Center,Prostate adenocarcinoma,Prostate
+4396,05,Indivumed,Lung adenocarcinoma,Lung
+A5RY,OL,University of Chicago,Breast invasive carcinoma,Breast
+6776,44,Christiana Healthcare,Lung adenocarcinoma,Lung
+A0HI,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A4QM,BR,Asterand,Stomach adenocarcinoma,Stomach
+A1GU,EY,University of North Carolina,Uterine Corpus Endometrial Carcinoma,Uterine
+A1FZ,A2,Walter Reed,Breast invasive carcinoma,Breast
+A7NK,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A7NF,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A0ZR,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+A7E7,SU,Global Bioclinical-Moldova,Prostate adenocarcinoma,Prostate
+A6IM,QU,Harvard Beth Israel,Prostate adenocarcinoma,Prostate
+A1E4,AP,MSKCC,Uterine Corpus Endometrial Carcinoma,Uterine
+8209,FP,International Genomics Consortium,Stomach adenocarcinoma,Stomach
+7079,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+A3XX,A2,Walter Reed,Breast invasive carcinoma,Breast
+A101,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+A4M3,97,Washington University - NYU,Lung adenocarcinoma,Lung
+A22U,EO,University Health Network,Uterine Corpus Endometrial Carcinoma,Uterine
+7109,50,University of Pittsburgh,Lung adenocarcinoma,Lung
+A1FC,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A1P3,EW,University of Miami,Breast invasive carcinoma,Breast
+A17N,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+6456,BR,Asterand,Stomach adenocarcinoma,Stomach
+A3QS,AJ,International Genomics Conosrtium,Uterine Corpus Endometrial Carcinoma,Uterine
+A1XG,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+7713,86,Asterand,Lung adenocarcinoma,Lung
+A27N,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+A1P6,EW,University of Miami,Breast invasive carcinoma,Breast
+A1C7,AX,Gynecologic Oncology Group,Uterine Corpus Endometrial Carcinoma,Uterine
+A5ZX,A7,Christiana Healthcare,Breast invasive carcinoma,Breast
+7760,69,Washington University - Cleveland Clinic,Lung adenocarcinoma,Lung
+A0CA,BK,Christiana Healthcare,Uterine Corpus Endometrial Carcinoma,Uterine
+A59K,69,Washington University - Cleveland Clinic,Lung adenocarcinoma,Lung
+A6IO,QU,Harvard Beth Israel,Prostate adenocarcinoma,Prostate
+A7HQ,V7,Medical College of Georgia,Breast invasive carcinoma,Breast
+4658,73,Roswell Park,Lung adenocarcinoma,Lung
+A9NI,ZG,University Medical Center Hamburg-Eppendorf,Prostate adenocarcinoma,Prostate
+A44U,BR,Asterand,Stomach adenocarcinoma,Stomach
+7163,78,Prince Charles Hospital,Lung adenocarcinoma,Lung
+A6SD,EW,University of Miami,Breast invasive carcinoma,Breast
+A0IS,AX,Gynecologic Oncology Group,Uterine Corpus Endometrial Carcinoma,Uterine
+A8QW,ZG,University Medical Center Hamburg-Eppendorf,Prostate adenocarcinoma,Prostate
+7567,95,Washington University - Emory,Lung adenocarcinoma,Lung
+6365,G9,Roswell Park,Prostate adenocarcinoma,Prostate
+5125,75,Ontario Institute for Cancer Research (OICR),Lung adenocarcinoma,Lung
+A55O,NJ,Washington University - Rush University,Lung adenocarcinoma,Lung
+7948,95,Washington University - Emory,Lung adenocarcinoma,Lung
+A1OY,EW,University of Miami,Breast invasive carcinoma,Breast
+A17Q,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+8055,86,Asterand,Lung adenocarcinoma,Lung
+A2FM,AC,International Genomics Consortium,Breast invasive carcinoma,Breast
+5899,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A3EL,AJ,International Genomics Conosrtium,Uterine Corpus Endometrial Carcinoma,Uterine
+A1NE,E9,Asterand,Breast invasive carcinoma,Breast
+A3Z5,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+A2IN,AX,Gynecologic Oncology Group,Uterine Corpus Endometrial Carcinoma,Uterine
+A65F,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+8207,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+7027,75,Ontario Institute for Cancer Research (OICR),Lung adenocarcinoma,Lung
+6207,75,Ontario Institute for Cancer Research (OICR),Lung adenocarcinoma,Lung
+A6BY,H9,ABS - IUPUI,Prostate adenocarcinoma,Prostate
+A9XI,Y6,University of Arizona,Prostate adenocarcinoma,Prostate
+A73Y,LL,Candler,Breast invasive carcinoma,Breast
+A139,BK,Christiana Healthcare,Uterine Corpus Endometrial Carcinoma,Uterine
+A46H,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A6G1,J4,ABS - Lahey Clinic,Prostate adenocarcinoma,Prostate
+7750,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+6970,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A74U,LD,Hartford Hospital,Breast invasive carcinoma,Breast
+A1MU,B5,Duke,Uterine Corpus Endometrial Carcinoma,Uterine
+A0MA,BG,University of Pittsburgh,Uterine Corpus Endometrial Carcinoma,Uterine
+AB20,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A2DI,GM,MD Anderson,Breast invasive carcinoma,Breast
+A0HY,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A1EO,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A3FS,AX,Gynecologic Oncology Group,Uterine Corpus Endometrial Carcinoma,Uterine
+7597,HJ,Fox Chase,Stomach adenocarcinoma,Stomach
+A87B,VP,Washington University,Prostate adenocarcinoma,Prostate
+A1N2,B5,Duke,Uterine Corpus Endometrial Carcinoma,Uterine
+6709,BR,Asterand,Stomach adenocarcinoma,Stomach
+8054,86,Asterand,Lung adenocarcinoma,Lung
+A2L8,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A0SG,A1,UCSF,Breast invasive carcinoma,Breast
+A11S,B5,Duke,Uterine Corpus Endometrial Carcinoma,Uterine
+A442,LL,Candler,Breast invasive carcinoma,Breast
+A927,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+A3EH,AC,International Genomics Consortium,Breast invasive carcinoma,Breast
+7539,78,Prince Charles Hospital,Lung adenocarcinoma,Lung
+8359,86,Asterand,Lung adenocarcinoma,Lung
+7521,G9,Roswell Park,Prostate adenocarcinoma,Prostate
+A1Y3,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+8074,86,Asterand,Lung adenocarcinoma,Lung
+A5BC,PG,Montefiore Medical Center,Uterine Corpus Endometrial Carcinoma,Uterine
+8608,HU,National Cancer Center Korea,Stomach adenocarcinoma,Stomach
+A2F8,FI,Washington University,Uterine Corpus Endometrial Carcinoma,Uterine
+5766,CH,Indivumed,Prostate adenocarcinoma,Prostate
+A7B0,KK,MD Anderson Cancer Center,Prostate adenocarcinoma,Prostate
+8091,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+8576,D7,Greater Poland Cancer Center,Stomach adenocarcinoma,Stomach
+A876,VP,Washington University,Prostate adenocarcinoma,Prostate
+AAR0,49,Johns Hopkins,Lung adenocarcinoma,Lung
+A102,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+A1GE,EY,University of North Carolina,Uterine Corpus Endometrial Carcinoma,Uterine
+A0HA,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A3YW,JL,ABS - Research Metrics Pakistan,Breast invasive carcinoma,Breast
+A2FR,EW,University of Miami,Breast invasive carcinoma,Breast
+A4S0,A2,Walter Reed,Breast invasive carcinoma,Breast
+A4T6,MP,Washington University - Mayo Clinic,Lung adenocarcinoma,Lung
+A8CY,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+A4SB,A7,Christiana Healthcare,Breast invasive carcinoma,Breast
+8508,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+4410,05,Indivumed,Lung adenocarcinoma,Lung
+5611,80,Ontario Institute for Cancer Research (OICR)/Ottawa,Lung adenocarcinoma,Lung
+A8R5,Z7,John Wayne Cancer Center,Breast invasive carcinoma,Breast
+6815,D7,Greater Poland Cancer Center,Stomach adenocarcinoma,Stomach
+6217,67,St Joseph's Medical Center (MD),Lung adenocarcinoma,Lung
+A0EP,A2,Walter Reed,Breast invasive carcinoma,Breast
+A8N5,RD,Peter MacCallum Cancer Center,Stomach adenocarcinoma,Stomach
+A0DQ,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A23E,AC,International Genomics Consortium,Breast invasive carcinoma,Breast
+7819,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+A0E0,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A0TT,AR,Mayo,Breast invasive carcinoma,Breast
+A57B,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A1XD,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+5743,CH,Indivumed,Prostate adenocarcinoma,Prostate
+A17L,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+A3AZ,EO,University Health Network,Uterine Corpus Endometrial Carcinoma,Uterine
+A4BL,KC,Cornell Medical College,Prostate adenocarcinoma,Prostate
+A4PE,BR,Asterand,Stomach adenocarcinoma,Stomach
+A7AV,KK,MD Anderson Cancer Center,Prostate adenocarcinoma,Prostate
+A1BU,DI,MD Anderson,Uterine Corpus Endometrial Carcinoma,Uterine
+3918,44,Christiana Healthcare,Lung adenocarcinoma,Lung
+A4YU,D7,Greater Poland Cancer Center,Stomach adenocarcinoma,Stomach
+A04L,AQ,UNC,Breast invasive carcinoma,Breast
+A9RS,73,Roswell Park,Lung adenocarcinoma,Lung
+A11E,B5,Duke,Uterine Corpus Endometrial Carcinoma,Uterine
+A8MW,RD,Peter MacCallum Cancer Center,Stomach adenocarcinoma,Stomach
+A226,E9,Asterand,Breast invasive carcinoma,Breast
+A3XL,GM,MD Anderson,Breast invasive carcinoma,Breast
+A0MK,BG,University of Pittsburgh,Uterine Corpus Endometrial Carcinoma,Uterine
+A11I,B5,Duke,Uterine Corpus Endometrial Carcinoma,Uterine
+5055,50,University of Pittsburgh,Lung adenocarcinoma,Lung
+AA15,S3,Albert Einstein Medical Center,Breast invasive carcinoma,Breast
+A51U,MS,University of Minnesota,Breast invasive carcinoma,Breast
+A2LQ,AR,Mayo,Breast invasive carcinoma,Breast
+A4SE,A7,Christiana Healthcare,Breast invasive carcinoma,Breast
+8075,86,Asterand,Lung adenocarcinoma,Lung
+A295,E9,Asterand,Breast invasive carcinoma,Breast
+6348,G9,Roswell Park,Prostate adenocarcinoma,Prostate
+A3AS,EO,University Health Network,Uterine Corpus Endometrial Carcinoma,Uterine
+A5YN,LL,Candler,Breast invasive carcinoma,Breast
+A7AQ,KK,MD Anderson Cancer Center,Prostate adenocarcinoma,Prostate
+A872,VP,Washington University,Prostate adenocarcinoma,Prostate
+A2HD,AX,Gynecologic Oncology Group,Uterine Corpus Endometrial Carcinoma,Uterine
+A2EW,FI,Washington University,Uterine Corpus Endometrial Carcinoma,Uterine
+A66U,LD,Hartford Hospital,Breast invasive carcinoma,Breast
+AA69,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+5375,35,Cureline,Lung adenocarcinoma,Lung
+A1G1,A2,Walter Reed,Breast invasive carcinoma,Breast
+A174,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+A4SY,MP,Washington University - Mayo Clinic,Lung adenocarcinoma,Lung
+A1EU,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+6385,G9,Roswell Park,Prostate adenocarcinoma,Prostate
+7327,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A0H9,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A6RA,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A3DG,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+8552,97,Washington University - NYU,Lung adenocarcinoma,Lung
+6146,44,Christiana Healthcare,Lung adenocarcinoma,Lung
+A6IW,AC,International Genomics Consortium,Breast invasive carcinoma,Breast
+A5RV,OL,University of Chicago,Breast invasive carcinoma,Breast
+A2DO,GM,MD Anderson,Breast invasive carcinoma,Breast
+A0CO,A2,Walter Reed,Breast invasive carcinoma,Breast
+A8MU,V1,University of California San Francisco,Prostate adenocarcinoma,Prostate
+A40C,B6,Duke,Breast invasive carcinoma,Breast
+A6IV,AC,International Genomics Consortium,Breast invasive carcinoma,Breast
+A2L7,BG,University of Pittsburgh,Uterine Corpus Endometrial Carcinoma,Uterine
+A9O9,V1,University of California San Francisco,Prostate adenocarcinoma,Prostate
+8175,97,Washington University - NYU,Lung adenocarcinoma,Lung
+A201,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A8OS,AC,International Genomics Consortium,Breast invasive carcinoma,Breast
+A8WL,V1,University of California San Francisco,Prostate adenocarcinoma,Prostate
+A7EA,SW,Global Bioclinical-Moldova,Stomach adenocarcinoma,Stomach
+8261,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+7212,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+A3G8,AX,Gynecologic Oncology Group,Uterine Corpus Endometrial Carcinoma,Uterine
+A8CW,AJ,International Genomics Conosrtium,Uterine Corpus Endometrial Carcinoma,Uterine
+A1NI,E9,Asterand,Breast invasive carcinoma,Breast
+A0ZP,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+A26Z,C8,ILSBio,Breast invasive carcinoma,Breast
+A56F,BK,Christiana Healthcare,Uterine Corpus Endometrial Carcinoma,Uterine
+7152,78,Prince Charles Hospital,Lung adenocarcinoma,Lung
+A2DL,GM,MD Anderson,Breast invasive carcinoma,Breast
+A4TH,MP,Washington University - Mayo Clinic,Lung adenocarcinoma,Lung
+A1E0,AP,MSKCC,Uterine Corpus Endometrial Carcinoma,Uterine
+A452,BR,Asterand,Stomach adenocarcinoma,Stomach
+8394,62,Thoraxklinik at University Hospital Heidelberg,Lung adenocarcinoma,Lung
+A1IF,E2,Roswell Park,Breast invasive carcinoma,Breast
+A2CY,FI,Washington University,Uterine Corpus Endometrial Carcinoma,Uterine
+A8OQ,AC,International Genomics Consortium,Breast invasive carcinoma,Breast
+A7AW,KK,MD Anderson Cancer Center,Prostate adenocarcinoma,Prostate
+A6BX,H9,ABS - IUPUI,Prostate adenocarcinoma,Prostate
+A16G,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+A6IL,QU,Harvard Beth Israel,Prostate adenocarcinoma,Prostate
+5510,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A9TH,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+A16N,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+A4S2,A2,Walter Reed,Breast invasive carcinoma,Breast
+A1RH,E9,Asterand,Breast invasive carcinoma,Breast
+A8HM,YL,PROCURE Biobank,Prostate adenocarcinoma,Prostate
+8631,FP,International Genomics Consortium,Stomach adenocarcinoma,Stomach
+5815,64,Fox Chase,Lung adenocarcinoma,Lung
+A1ET,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A4GN,HU,National Cancer Center Korea,Stomach adenocarcinoma,Stomach
+7196,BR,Asterand,Stomach adenocarcinoma,Stomach
+A179,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+7552,97,Washington University - NYU,Lung adenocarcinoma,Lung
+A255,AR,Mayo,Breast invasive carcinoma,Breast
+A0TV,AR,Mayo,Breast invasive carcinoma,Breast
+6847,91,ABS - IUPUI,Lung adenocarcinoma,Lung
+A4TA,MP,Washington University - Mayo Clinic,Lung adenocarcinoma,Lung
+8682,BR,Asterand,Stomach adenocarcinoma,Stomach
+A8F4,L9,Candler,Lung adenocarcinoma,Lung
+A0I1,B6,Duke,Breast invasive carcinoma,Breast
+6203,75,Ontario Institute for Cancer Research (OICR),Lung adenocarcinoma,Lung
+A8TA,XQ,University of Sao Paulo,Prostate adenocarcinoma,Prostate
+A0U3,AR,Mayo,Breast invasive carcinoma,Breast
+7959,BR,Asterand,Stomach adenocarcinoma,Stomach
+8669,86,Asterand,Lung adenocarcinoma,Lung
+A8LX,PL,Institute of Human Virology Nigeria,Breast invasive carcinoma,Breast
+A94P,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+A6RJ,IN,University of Pittsburgh,Stomach adenocarcinoma,Stomach
+A8F1,QS,Candler,Uterine Corpus Endometrial Carcinoma,Uterine
+A2AD,BG,University of Pittsburgh,Uterine Corpus Endometrial Carcinoma,Uterine
+A1IG,E2,Roswell Park,Breast invasive carcinoma,Breast
+A6M7,J4,ABS - Lahey Clinic,Prostate adenocarcinoma,Prostate
+A1FU,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+8371,BR,Asterand,Stomach adenocarcinoma,Stomach
+A549,EY,University of North Carolina,Uterine Corpus Endometrial Carcinoma,Uterine
+7901,BR,Asterand,Stomach adenocarcinoma,Stomach
+A441,LL,Candler,Breast invasive carcinoma,Breast
+7671,44,Christiana Healthcare,Lung adenocarcinoma,Lung
+A0YM,A2,Walter Reed,Breast invasive carcinoma,Breast
+A0YH,A2,Walter Reed,Breast invasive carcinoma,Breast
+A8SF,YL,PROCURE Biobank,Prostate adenocarcinoma,Prostate
+A1GW,EY,University of North Carolina,Uterine Corpus Endometrial Carcinoma,Uterine
+8457,50,University of Pittsburgh,Lung adenocarcinoma,Lung
+A94R,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+A4BN,KC,Cornell Medical College,Prostate adenocarcinoma,Prostate
+A1JI,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+6525,D7,Greater Poland Cancer Center,Stomach adenocarcinoma,Stomach
+7815,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A3VZ,KP,British Columbia Cancer Agency,Uterine Corpus Endometrial Carcinoma,Uterine
+A3FV,AX,Gynecologic Oncology Group,Uterine Corpus Endometrial Carcinoma,Uterine
+A0B3,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A3XU,A2,Walter Reed,Breast invasive carcinoma,Breast
+A8F6,ZA,Candler,Stomach adenocarcinoma,Stomach
+A0YU,BG,University of Pittsburgh,Uterine Corpus Endometrial Carcinoma,Uterine
+A10B,E2,Roswell Park,Breast invasive carcinoma,Breast
+A4S1,A2,Walter Reed,Breast invasive carcinoma,Breast
+A4JP,93,Washington University - St. Louis,Lung adenocarcinoma,Lung
+5794,CH,Indivumed,Prostate adenocarcinoma,Prostate
+8203,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A4TI,MP,Washington University - Mayo Clinic,Lung adenocarcinoma,Lung
+7325,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A1X6,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+A26F,A7,Christiana Healthcare,Breast invasive carcinoma,Breast
+5045,50,University of Pittsburgh,Lung adenocarcinoma,Lung
+8534,CD,ILSBio,Stomach adenocarcinoma,Stomach
+A1OX,EW,University of Miami,Breast invasive carcinoma,Breast
+A879,VP,Washington University,Prostate adenocarcinoma,Prostate
+A2G6,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+A4MJ,CD,ILSBio,Stomach adenocarcinoma,Stomach
+A1J5,EW,University of Miami,Breast invasive carcinoma,Breast
+5645,44,Christiana Healthcare,Lung adenocarcinoma,Lung
+4441,CG,Indivumed,Stomach adenocarcinoma,Stomach
+A1FJ,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+4415,05,Indivumed,Lung adenocarcinoma,Lung
+A489,CD,ILSBio,Stomach adenocarcinoma,Stomach
+6775,44,Christiana Healthcare,Lung adenocarcinoma,Lung
+A6E8,KK,MD Anderson Cancer Center,Prostate adenocarcinoma,Prostate
+8254,69,Washington University - Cleveland Clinic,Lung adenocarcinoma,Lung
+7136,HF,Ontario Institute for Cancer Research (OICR),Stomach adenocarcinoma,Stomach
+A26Y,C8,ILSBio,Breast invasive carcinoma,Breast
+A2QN,AJ,International Genomics Conosrtium,Uterine Corpus Endometrial Carcinoma,Uterine
+8059,BR,Asterand,Stomach adenocarcinoma,Stomach
+A94T,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+A177,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+7509,G9,Roswell Park,Prostate adenocarcinoma,Prostate
+A0TZ,AR,Mayo,Breast invasive carcinoma,Breast
+7771,91,ABS - IUPUI,Lung adenocarcinoma,Lung
+A8FO,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A6E4,KK,MD Anderson Cancer Center,Prostate adenocarcinoma,Prostate
+A8IF,KK,MD Anderson Cancer Center,Prostate adenocarcinoma,Prostate
+AA0Z,S3,Albert Einstein Medical Center,Breast invasive carcinoma,Breast
+A66I,OL,University of Chicago,Breast invasive carcinoma,Breast
+AALK,3C,Columbia University,Breast invasive carcinoma,Breast
+A1CN,AX,Gynecologic Oncology Group,Uterine Corpus Endometrial Carcinoma,Uterine
+A66V,FC,Asterand,Prostate adenocarcinoma,Prostate
+A7SV,L9,Candler,Lung adenocarcinoma,Lung
+A4BR,KC,Cornell Medical College,Prostate adenocarcinoma,Prostate
+5798,CD,ILSBio,Stomach adenocarcinoma,Stomach
+A25B,A2,Walter Reed,Breast invasive carcinoma,Breast
+7626,53,University of Miami,Lung adenocarcinoma,Lung
+A400,B6,Duke,Breast invasive carcinoma,Breast
+A5TJ,B7,Cureline,Stomach adenocarcinoma,Stomach
+A6FR,LL,Candler,Breast invasive carcinoma,Breast
+A5RZ,OL,University of Chicago,Breast invasive carcinoma,Breast
+A3BD,AJ,International Genomics Conosrtium,Uterine Corpus Endometrial Carcinoma,Uterine
+8615,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A11Q,B5,Duke,Uterine Corpus Endometrial Carcinoma,Uterine
+A1BD,E2,Roswell Park,Breast invasive carcinoma,Breast
+AATZ,J4,ABS - Lahey Clinic,Prostate adenocarcinoma,Prostate
+6521,D7,Greater Poland Cancer Center,Stomach adenocarcinoma,Stomach
+8395,62,Thoraxklinik at University Hospital Heidelberg,Lung adenocarcinoma,Lung
+8058,BR,Asterand,Stomach adenocarcinoma,Stomach
+A4GJ,HU,National Cancer Center Korea,Stomach adenocarcinoma,Stomach
+A17M,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+A917,PG,Montefiore Medical Center,Uterine Corpus Endometrial Carcinoma,Uterine
+A11V,B5,Duke,Uterine Corpus Endometrial Carcinoma,Uterine
+A0CK,A2,Walter Reed,Breast invasive carcinoma,Breast
+5512,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+8171,97,Washington University - NYU,Lung adenocarcinoma,Lung
+7218,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A0JM,AO,MSKCC,Breast invasive carcinoma,Breast
+8648,78,Prince Charles Hospital,Lung adenocarcinoma,Lung
+A9LN,ZG,University Medical Center Hamburg-Eppendorf,Prostate adenocarcinoma,Prostate
+A0U9,BS,University of Hawaii,Uterine Corpus Endometrial Carcinoma,Uterine
+5744,CH,Indivumed,Prostate adenocarcinoma,Prostate
+8085,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A2F9,FI,Washington University,Uterine Corpus Endometrial Carcinoma,Uterine
+7147,78,Prince Charles Hospital,Lung adenocarcinoma,Lung
+A2HK,AX,Gynecologic Oncology Group,Uterine Corpus Endometrial Carcinoma,Uterine
+AAAK,4H,Proteogenex; Inc.,Breast invasive carcinoma,Breast
+A1RI,E9,Asterand,Breast invasive carcinoma,Breast
+A2LK,AR,Mayo,Breast invasive carcinoma,Breast
+6822,D7,Greater Poland Cancer Center,Stomach adenocarcinoma,Stomach
+A1JL,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+A91X,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+A202,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A59Y,KK,MD Anderson Cancer Center,Prostate adenocarcinoma,Prostate
+A9LZ,ZG,University Medical Center Hamburg-Eppendorf,Prostate adenocarcinoma,Prostate
+7314,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A0V6,BS,University of Hawaii,Uterine Corpus Endometrial Carcinoma,Uterine
+A4PD,BR,Asterand,Stomach adenocarcinoma,Stomach
+A0XL,AN,Cureline,Breast invasive carcinoma,Breast
+A4N4,MN,BLN - Baylor,Lung adenocarcinoma,Lung
+A87H,VP,Washington University,Prostate adenocarcinoma,Prostate
+A9DK,XJ,University of Kansas,Prostate adenocarcinoma,Prostate
+A1BC,E2,Roswell Park,Breast invasive carcinoma,Breast
+A4SS,44,Christiana Healthcare,Lung adenocarcinoma,Lung
+A8P3,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+A9DI,XJ,University of Kansas,Prostate adenocarcinoma,Prostate
+5931,50,University of Pittsburgh,Lung adenocarcinoma,Lung
+7283,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A2QU,DI,MD Anderson,Uterine Corpus Endometrial Carcinoma,Uterine
+A1B0,E2,Roswell Park,Breast invasive carcinoma,Breast
+A5FX,AP,MSKCC,Uterine Corpus Endometrial Carcinoma,Uterine
+A0ZO,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+7715,BR,Asterand,Stomach adenocarcinoma,Stomach
+A3PX,FI,Washington University,Uterine Corpus Endometrial Carcinoma,Uterine
+6206,75,Ontario Institute for Cancer Research (OICR),Lung adenocarcinoma,Lung
+7974,69,Washington University - Cleveland Clinic,Lung adenocarcinoma,Lung
+AB1X,IN,University of Pittsburgh,Stomach adenocarcinoma,Stomach
+A8PJ,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+A1AU,AR,Mayo,Breast invasive carcinoma,Breast
+A8MM,V1,University of California San Francisco,Prostate adenocarcinoma,Prostate
+5723,CG,Indivumed,Stomach adenocarcinoma,Stomach
+5527,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+7321,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A0YF,A2,Walter Reed,Breast invasive carcinoma,Breast
+A1FM,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+7043,95,Washington University - Emory,Lung adenocarcinoma,Lung
+5505,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+5741,CH,Indivumed,Prostate adenocarcinoma,Prostate
+A0ZZ,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+8255,69,Washington University - Cleveland Clinic,Lung adenocarcinoma,Lung
+8672,86,Asterand,Lung adenocarcinoma,Lung
+5506,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A4YG,NJ,Washington University - Rush University,Lung adenocarcinoma,Lung
+7542,78,Prince Charles Hospital,Lung adenocarcinoma,Lung
+A9L2,ZG,University Medical Center Hamburg-Eppendorf,Prostate adenocarcinoma,Prostate
+8497,91,ABS - IUPUI,Lung adenocarcinoma,Lung
+A0SU,A2,Walter Reed,Breast invasive carcinoma,Breast
+A0GR,A5,Cedars Sinai,Uterine Corpus Endometrial Carcinoma,Uterine
+AAU2,J4,ABS - Lahey Clinic,Prostate adenocarcinoma,Prostate
+AA1F,4L,Proteogenex; Inc.,Prostate adenocarcinoma,Prostate
+A5FK,E9,Asterand,Breast invasive carcinoma,Breast
+A4IZ,BR,Asterand,Stomach adenocarcinoma,Stomach
+8039,95,Washington University - Emory,Lung adenocarcinoma,Lung
+A59V,KK,MD Anderson Cancer Center,Prostate adenocarcinoma,Prostate
+5725,CG,Indivumed,Stomach adenocarcinoma,Stomach
+A1QX,EC,Asterand,Uterine Corpus Endometrial Carcinoma,Uterine
+7711,86,Asterand,Lung adenocarcinoma,Lung
+A7NJ,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A67K,J4,ABS - Lahey Clinic,Prostate adenocarcinoma,Prostate
+A0XT,AN,Cureline,Breast invasive carcinoma,Breast
+A8R6,Z7,John Wayne Cancer Center,Breast invasive carcinoma,Breast
+6212,75,Ontario Institute for Cancer Research (OICR),Lung adenocarcinoma,Lung
+A1JG,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+A1GH,EY,University of North Carolina,Uterine Corpus Endometrial Carcinoma,Uterine
+A1XY,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+A88L,VN,NCI Urologic Oncology Branch,Prostate adenocarcinoma,Prostate
+8367,BR,Asterand,Stomach adenocarcinoma,Stomach
+7667,44,Christiana Healthcare,Lung adenocarcinoma,Lung
+A1OF,A5,Cedars Sinai,Uterine Corpus Endometrial Carcinoma,Uterine
+A9Z9,V1,University of California San Francisco,Prostate adenocarcinoma,Prostate
+A7ZF,R5,MD Anderson Cancer Center,Stomach adenocarcinoma,Stomach
+5644,44,Christiana Healthcare,Lung adenocarcinoma,Lung
+A5YM,LL,Candler,Breast invasive carcinoma,Breast
+A0JF,AO,MSKCC,Breast invasive carcinoma,Breast
+A0WV,B6,Duke,Breast invasive carcinoma,Breast
+A0U2,AR,Mayo,Breast invasive carcinoma,Breast
+A1HF,C8,ILSBio,Breast invasive carcinoma,Breast
+A7ZI,R5,MD Anderson Cancer Center,Stomach adenocarcinoma,Stomach
+AAAU,3C,Columbia University,Breast invasive carcinoma,Breast
+5522,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+5072,50,University of Pittsburgh,Lung adenocarcinoma,Lung
+A0GZ,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+5578,D7,Greater Poland Cancer Center,Stomach adenocarcinoma,Stomach
+A8II,KK,MD Anderson Cancer Center,Prostate adenocarcinoma,Prostate
+A0C0,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A7C1,RD,Peter MacCallum Cancer Center,Stomach adenocarcinoma,Stomach
+7704,BR,Asterand,Stomach adenocarcinoma,Stomach
+7347,93,Washington University - St. Louis,Lung adenocarcinoma,Lung
+A5XU,AC,International Genomics Consortium,Breast invasive carcinoma,Breast
+A1PE,EW,University of Miami,Breast invasive carcinoma,Breast
+AARE,49,Johns Hopkins,Lung adenocarcinoma,Lung
+A8QX,ZG,University Medical Center Hamburg-Eppendorf,Prostate adenocarcinoma,Prostate
+7907,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+8674,86,Asterand,Lung adenocarcinoma,Lung
+A73Z,LL,Candler,Breast invasive carcinoma,Breast
+5818,B7,Cureline,Stomach adenocarcinoma,Stomach
+7220,78,Prince Charles Hospital,Lung adenocarcinoma,Lung
+A2QO,AJ,International Genomics Conosrtium,Uterine Corpus Endometrial Carcinoma,Uterine
+A3J1,A7,Christiana Healthcare,Breast invasive carcinoma,Breast
+A2DB,GM,MD Anderson,Breast invasive carcinoma,Breast
+8028,99,Washington University - Alabama,Lung adenocarcinoma,Lung
+5732,CG,Indivumed,Stomach adenocarcinoma,Stomach
+A0SI,A1,UCSF,Breast invasive carcinoma,Breast
+7914,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A6HE,E9,Asterand,Breast invasive carcinoma,Breast
+A1DV,AP,MSKCC,Uterine Corpus Endometrial Carcinoma,Uterine
+A1DP,AP,MSKCC,Uterine Corpus Endometrial Carcinoma,Uterine
+A1GL,EY,University of North Carolina,Uterine Corpus Endometrial Carcinoma,Uterine
+A423,EW,University of Miami,Breast invasive carcinoma,Breast
+A3NC,AJ,International Genomics Conosrtium,Uterine Corpus Endometrial Carcinoma,Uterine
+A65B,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A1NH,E9,Asterand,Breast invasive carcinoma,Breast
+A0BT,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A93S,UU,Mary Bird Perkins Cancer Center - Our Lady of the Lake,Breast invasive carcinoma,Breast
+A1F2,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+5724,CG,Indivumed,Stomach adenocarcinoma,Stomach
+5428,05,Indivumed,Lung adenocarcinoma,Lung
+A1IE,E2,Roswell Park,Breast invasive carcinoma,Breast
+A3AU,EO,University Health Network,Uterine Corpus Endometrial Carcinoma,Uterine
+A7O7,R5,MD Anderson Cancer Center,Stomach adenocarcinoma,Stomach
+6830,91,ABS - IUPUI,Lung adenocarcinoma,Lung
+7161,78,Prince Charles Hospital,Lung adenocarcinoma,Lung
+A251,AR,Mayo,Breast invasive carcinoma,Breast
+A1NG,E9,Asterand,Breast invasive carcinoma,Breast
+A1J3,EW,University of Miami,Breast invasive carcinoma,Breast
+A2K3,A5,Cedars Sinai,Uterine Corpus Endometrial Carcinoma,Uterine
+A26V,C8,ILSBio,Breast invasive carcinoma,Breast
+A2FO,AC,International Genomics Consortium,Breast invasive carcinoma,Breast
+A3BF,AJ,International Genomics Conosrtium,Uterine Corpus Endometrial Carcinoma,Uterine
+A663,MX,MSKCC,Stomach adenocarcinoma,Stomach
+5608,80,Ontario Institute for Cancer Research (OICR)/Ottawa,Lung adenocarcinoma,Lung
+8192,J2,ABS - Lahey Clinic,Lung adenocarcinoma,Lung
+A4CS,BR,Asterand,Stomach adenocarcinoma,Stomach
+6817,D7,Greater Poland Cancer Center,Stomach adenocarcinoma,Stomach
+A5PX,GM,MD Anderson,Breast invasive carcinoma,Breast
+A88M,VN,NCI Urologic Oncology Branch,Prostate adenocarcinoma,Prostate
+6705,BR,Asterand,Stomach adenocarcinoma,Stomach
+A11O,B5,Duke,Uterine Corpus Endometrial Carcinoma,Uterine
+6835,91,ABS - IUPUI,Lung adenocarcinoma,Lung
+A1H3,AQ,UNC,Breast invasive carcinoma,Breast
+A4TD,MP,Washington University - Mayo Clinic,Lung adenocarcinoma,Lung
+A4M1,97,Washington University - NYU,Lung adenocarcinoma,Lung
+A899,XX,Spectrum Health,Breast invasive carcinoma,Breast
+A121,B5,Duke,Uterine Corpus Endometrial Carcinoma,Uterine
+A1NA,E9,Asterand,Breast invasive carcinoma,Breast
+A9ZG,V1,University of California San Francisco,Prostate adenocarcinoma,Prostate
+A8CT,AJ,International Genomics Conosrtium,Uterine Corpus Endometrial Carcinoma,Uterine
+A175,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+8527,CD,ILSBio,Stomach adenocarcinoma,Stomach
+A9DX,XJ,University of Kansas,Prostate adenocarcinoma,Prostate
+A2CX,FI,Washington University,Uterine Corpus Endometrial Carcinoma,Uterine
+A4HD,HU,National Cancer Center Korea,Stomach adenocarcinoma,Stomach
+6831,91,ABS - IUPUI,Lung adenocarcinoma,Lung
+A6S9,EW,University of Miami,Breast invasive carcinoma,Breast
+5532,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A1C5,AX,Gynecologic Oncology Group,Uterine Corpus Endometrial Carcinoma,Uterine
+5792,CH,Indivumed,Prostate adenocarcinoma,Prostate
+A4TE,MP,Washington University - Mayo Clinic,Lung adenocarcinoma,Lung
+8470,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A0JD,AO,MSKCC,Breast invasive carcinoma,Breast
+A8TB,XQ,University of Sao Paulo,Prostate adenocarcinoma,Prostate
+A16S,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+A5PV,GM,MD Anderson,Breast invasive carcinoma,Breast
+A4GX,HU,National Cancer Center Korea,Stomach adenocarcinoma,Stomach
+A17A,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+A24G,EC,Asterand,Uterine Corpus Endometrial Carcinoma,Uterine
+A2DF,GM,MD Anderson,Breast invasive carcinoma,Breast
+6706,BR,Asterand,Stomach adenocarcinoma,Stomach
+A479,44,Christiana Healthcare,Lung adenocarcinoma,Lung
+A1O7,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+A107,E2,Roswell Park,Breast invasive carcinoma,Breast
+A52E,J9,Melbourne Health,Prostate adenocarcinoma,Prostate
+A9CR,ZQ,Tayside Tissue Bank,Stomach adenocarcinoma,Stomach
+A26G,A7,Christiana Healthcare,Breast invasive carcinoma,Breast
+A4JN,93,Washington University - St. Louis,Lung adenocarcinoma,Lung
+A3IA,AJ,International Genomics Conosrtium,Uterine Corpus Endometrial Carcinoma,Uterine
+6818,D7,Greater Poland Cancer Center,Stomach adenocarcinoma,Stomach
+8299,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A1RC,E9,Asterand,Breast invasive carcinoma,Breast
+A3BB,AC,International Genomics Consortium,Breast invasive carcinoma,Breast
+A1XO,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+8399,62,Thoraxklinik at University Hospital Heidelberg,Lung adenocarcinoma,Lung
+A9WK,YL,PROCURE Biobank,Prostate adenocarcinoma,Prostate
+A3NY,GM,MD Anderson,Breast invasive carcinoma,Breast
+6742,49,Johns Hopkins,Lung adenocarcinoma,Lung
+8680,BR,Asterand,Stomach adenocarcinoma,Stomach
+A4G9,HU,National Cancer Center Korea,Stomach adenocarcinoma,Stomach
+8616,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A1XW,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+A5YR,QS,Candler,Uterine Corpus Endometrial Carcinoma,Uterine
+A9DQ,XJ,University of Kansas,Prostate adenocarcinoma,Prostate
+A0SY,A2,Walter Reed,Breast invasive carcinoma,Breast
+A0YL,A2,Walter Reed,Breast invasive carcinoma,Breast
+6214,75,Ontario Institute for Cancer Research (OICR),Lung adenocarcinoma,Lung
+7727,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A212,EY,University of North Carolina,Uterine Corpus Endometrial Carcinoma,Uterine
+8361,BR,Asterand,Stomach adenocarcinoma,Stomach
+A2HA,AX,Gynecologic Oncology Group,Uterine Corpus Endometrial Carcinoma,Uterine
+A2KD,A7,Christiana Healthcare,Breast invasive carcinoma,Breast
+A2QK,AJ,International Genomics Conosrtium,Uterine Corpus Endometrial Carcinoma,Uterine
+A1CE,AX,Gynecologic Oncology Group,Uterine Corpus Endometrial Carcinoma,Uterine
+A1C9,AX,Gynecologic Oncology Group,Uterine Corpus Endometrial Carcinoma,Uterine
+5779,64,Fox Chase,Lung adenocarcinoma,Lung
+A3G4,AX,Gynecologic Oncology Group,Uterine Corpus Endometrial Carcinoma,Uterine
+A9L1,ZG,University Medical Center Hamburg-Eppendorf,Prostate adenocarcinoma,Prostate
+8089,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A724,M7,University of North Carolina,Prostate adenocarcinoma,Prostate
+A0RM,B6,Duke,Breast invasive carcinoma,Breast
+A743,L9,Candler,Lung adenocarcinoma,Lung
+A5UG,MX,MSKCC,Stomach adenocarcinoma,Stomach
+A274,C8,ILSBio,Breast invasive carcinoma,Breast
+A5DV,AJ,International Genomics Conosrtium,Uterine Corpus Endometrial Carcinoma,Uterine
+A1GT,EY,University of North Carolina,Uterine Corpus Endometrial Carcinoma,Uterine
+A16Y,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+A4J7,BR,Asterand,Stomach adenocarcinoma,Stomach
+A3FT,AX,Gynecologic Oncology Group,Uterine Corpus Endometrial Carcinoma,Uterine
+A24H,AR,Mayo,Breast invasive carcinoma,Breast
+A8N6,RD,Peter MacCallum Cancer Center,Stomach adenocarcinoma,Stomach
+A0V8,BS,University of Hawaii,Uterine Corpus Endometrial Carcinoma,Uterine
+7998,FP,International Genomics Consortium,Stomach adenocarcinoma,Stomach
+A2DC,GM,MD Anderson,Breast invasive carcinoma,Breast
+A4YQ,NJ,Washington University - Rush University,Lung adenocarcinoma,Lung
+6849,91,ABS - IUPUI,Lung adenocarcinoma,Lung
+7820,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+8301,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+5763,CH,Indivumed,Prostate adenocarcinoma,Prostate
+6592,50,University of Pittsburgh,Lung adenocarcinoma,Lung
+A1G6,A2,Walter Reed,Breast invasive carcinoma,Breast
+6565,BR,Asterand,Stomach adenocarcinoma,Stomach
+A8HJ,YL,PROCURE Biobank,Prostate adenocarcinoma,Prostate
+A1AQ,AR,Mayo,Breast invasive carcinoma,Breast
+A1R4,E9,Asterand,Breast invasive carcinoma,Breast
+A17C,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+5511,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A8FS,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A1EX,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A8LY,PL,Institute of Human Virology Nigeria,Breast invasive carcinoma,Breast
+6543,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A8D1,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+A3W5,AC,International Genomics Consortium,Breast invasive carcinoma,Breast
+A1L7,E2,Roswell Park,Breast invasive carcinoma,Breast
+A4J9,BR,Asterand,Stomach adenocarcinoma,Stomach
+6563,BR,Asterand,Stomach adenocarcinoma,Stomach
+8090,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+7723,BR,Asterand,Stomach adenocarcinoma,Stomach
+A0BS,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+5122,75,Ontario Institute for Cancer Research (OICR),Lung adenocarcinoma,Lung
+A9Q3,LL,Candler,Breast invasive carcinoma,Breast
+A7AU,KK,MD Anderson Cancer Center,Prostate adenocarcinoma,Prostate
+A249,E9,Asterand,Breast invasive carcinoma,Breast
+8536,CD,ILSBio,Stomach adenocarcinoma,Stomach
+A1J1,EW,University of Miami,Breast invasive carcinoma,Breast
+8025,99,Washington University - Alabama,Lung adenocarcinoma,Lung
+7955,86,Asterand,Lung adenocarcinoma,Lung
+A17D,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+A1AO,AR,Mayo,Breast invasive carcinoma,Breast
+6852,BR,Asterand,Stomach adenocarcinoma,Stomach
+A1AJ,AR,Mayo,Breast invasive carcinoma,Breast
+A8OP,AC,International Genomics Consortium,Breast invasive carcinoma,Breast
+A1Y8,EO,University Health Network,Uterine Corpus Endometrial Carcinoma,Uterine
+8281,86,Asterand,Lung adenocarcinoma,Lung
+A2K4,A5,Cedars Sinai,Uterine Corpus Endometrial Carcinoma,Uterine
+5740,CH,Indivumed,Prostate adenocarcinoma,Prostate
+A0SJ,A1,UCSF,Breast invasive carcinoma,Breast
+A0VX,BG,University of Pittsburgh,Uterine Corpus Endometrial Carcinoma,Uterine
+7913,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A06H,AX,Gynecologic Oncology Group,Uterine Corpus Endometrial Carcinoma,Uterine
+A4BD,91,ABS - IUPUI,Lung adenocarcinoma,Lung
+A424,EW,University of Miami,Breast invasive carcinoma,Breast
+A2K7,A5,Cedars Sinai,Uterine Corpus Endometrial Carcinoma,Uterine
+A1FR,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A8WS,V1,University of California San Francisco,Prostate adenocarcinoma,Prostate
+A1AK,AR,Mayo,Breast invasive carcinoma,Breast
+A17S,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+A3G9,AX,Gynecologic Oncology Group,Uterine Corpus Endometrial Carcinoma,Uterine
+A9OY,V1,University of California San Francisco,Prostate adenocarcinoma,Prostate
+8289,BR,Asterand,Stomach adenocarcinoma,Stomach
+7570,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A0G1,A5,Cedars Sinai,Uterine Corpus Endometrial Carcinoma,Uterine
+6177,F1,UNC,Stomach adenocarcinoma,Stomach
+A5DD,PE,Fox Chase,Breast invasive carcinoma,Breast
+A4JI,FC,Asterand,Prostate adenocarcinoma,Prostate
+5514,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A1RA,E9,Asterand,Breast invasive carcinoma,Breast
+A18C,BG,University of Pittsburgh,Uterine Corpus Endometrial Carcinoma,Uterine
+A2DM,GM,MD Anderson,Breast invasive carcinoma,Breast
+A3E8,EW,University of Miami,Breast invasive carcinoma,Breast
+A5D7,OL,University of Chicago,Breast invasive carcinoma,Breast
+A8CV,AJ,International Genomics Conosrtium,Uterine Corpus Endometrial Carcinoma,Uterine
+A2G5,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+A2EU,FI,Washington University,Uterine Corpus Endometrial Carcinoma,Uterine
+5933,50,University of Pittsburgh,Lung adenocarcinoma,Lung
+A7XG,NJ,Washington University - Rush University,Lung adenocarcinoma,Lung
+AA10,S3,Albert Einstein Medical Center,Breast invasive carcinoma,Breast
+A24R,AR,Mayo,Breast invasive carcinoma,Breast
+A1HO,C8,ILSBio,Breast invasive carcinoma,Breast
+6351,G9,Roswell Park,Prostate adenocarcinoma,Prostate
+7748,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+2668,44,Christiana Healthcare,Lung adenocarcinoma,Lung
+6593,50,University of Pittsburgh,Lung adenocarcinoma,Lung
+7123,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A0VW,BG,University of Pittsburgh,Uterine Corpus Endometrial Carcinoma,Uterine
+A103,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+A9OX,V1,University of California San Francisco,Prostate adenocarcinoma,Prostate
+7232,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+A4J5,BR,Asterand,Stomach adenocarcinoma,Stomach
+A176,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+7077,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+A805,R5,MD Anderson Cancer Center,Stomach adenocarcinoma,Stomach
+A1KF,B6,Duke,Breast invasive carcinoma,Breast
+5754,CH,Indivumed,Prostate adenocarcinoma,Prostate
+A5YL,LL,Candler,Breast invasive carcinoma,Breast
+A9M4,ZG,University Medical Center Hamburg-Eppendorf,Prostate adenocarcinoma,Prostate
+A0BJ,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A4GH,HU,National Cancer Center Korea,Stomach adenocarcinoma,Stomach
+A3NG,AJ,International Genomics Conosrtium,Uterine Corpus Endometrial Carcinoma,Uterine
+A2QT,DI,MD Anderson,Uterine Corpus Endometrial Carcinoma,Uterine
+A8QZ,ZG,University Medical Center Hamburg-Eppendorf,Prostate adenocarcinoma,Prostate
+A94U,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+A402,B6,Duke,Breast invasive carcinoma,Breast
+A3YI,AC,International Genomics Consortium,Breast invasive carcinoma,Breast
+A2H4,AX,Gynecologic Oncology Group,Uterine Corpus Endometrial Carcinoma,Uterine
+5507,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A4Z0,D7,Greater Poland Cancer Center,Stomach adenocarcinoma,Stomach
+A2LO,AR,Mayo,Breast invasive carcinoma,Breast
+A4J2,BR,Asterand,Stomach adenocarcinoma,Stomach
+A8I6,KK,MD Anderson Cancer Center,Prostate adenocarcinoma,Prostate
+5790,CH,Indivumed,Prostate adenocarcinoma,Prostate
+A1H0,EY,University of North Carolina,Uterine Corpus Endometrial Carcinoma,Uterine
+A67N,J4,ABS - Lahey Clinic,Prostate adenocarcinoma,Prostate
+4424,05,Indivumed,Lung adenocarcinoma,Lung
+A444,L9,Candler,Lung adenocarcinoma,Lung
+6524,D7,Greater Poland Cancer Center,Stomach adenocarcinoma,Stomach
+A6J9,SL,St. Joseph's Hospital AZ,Uterine Corpus Endometrial Carcinoma,Uterine
+A3M8,C8,ILSBio,Breast invasive carcinoma,Breast
+A17U,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+A3PP,BG,University of Pittsburgh,Uterine Corpus Endometrial Carcinoma,Uterine
+A1DM,AP,MSKCC,Uterine Corpus Endometrial Carcinoma,Uterine
+A1OK,A5,Cedars Sinai,Uterine Corpus Endometrial Carcinoma,Uterine
+7081,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+A4M0,97,Washington University - NYU,Lung adenocarcinoma,Lung
+7829,FP,International Genomics Consortium,Stomach adenocarcinoma,Stomach
+A9ND,ZG,University Medical Center Hamburg-Eppendorf,Prostate adenocarcinoma,Prostate
+A0WH,DI,MD Anderson,Uterine Corpus Endometrial Carcinoma,Uterine
+A91Y,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+A1Y1,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+A1KR,AO,MSKCC,Breast invasive carcinoma,Breast
+A6R9,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A3XN,GM,MD Anderson,Breast invasive carcinoma,Breast
+A426,A7,Christiana Healthcare,Breast invasive carcinoma,Breast
+A0HB,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A6VY,A7,Christiana Healthcare,Breast invasive carcinoma,Breast
+7546,97,Washington University - NYU,Lung adenocarcinoma,Lung
+5524,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+8302,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A4J6,BR,Asterand,Stomach adenocarcinoma,Stomach
+A3TN,AC,International Genomics Consortium,Breast invasive carcinoma,Breast
+A1JS,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+A1OG,A5,Cedars Sinai,Uterine Corpus Endometrial Carcinoma,Uterine
+7540,78,Prince Charles Hospital,Lung adenocarcinoma,Lung
+5804,CD,ILSBio,Stomach adenocarcinoma,Stomach
+A248,E9,Asterand,Breast invasive carcinoma,Breast
+A24Z,AR,Mayo,Breast invasive carcinoma,Breast
+A4HB,HU,National Cancer Center Korea,Stomach adenocarcinoma,Stomach
+A4H6,HU,National Cancer Center Korea,Stomach adenocarcinoma,Stomach
+AARN,49,Johns Hopkins,Lung adenocarcinoma,Lung
+A4LX,97,Washington University - NYU,Lung adenocarcinoma,Lung
+A2FB,AC,International Genomics Consortium,Breast invasive carcinoma,Breast
+A72D,EY,University of North Carolina,Uterine Corpus Endometrial Carcinoma,Uterine
+AAJP,XK,Mayo Clinic Arizona,Prostate adenocarcinoma,Prostate
+8200,J4,ABS - Lahey Clinic,Prostate adenocarcinoma,Prostate
+8507,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A3M7,C8,ILSBio,Breast invasive carcinoma,Breast
+8687,BR,Asterand,Stomach adenocarcinoma,Stomach
+8655,78,Prince Charles Hospital,Lung adenocarcinoma,Lung
+5495,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A0JU,B5,Duke,Uterine Corpus Endometrial Carcinoma,Uterine
+A0XR,AN,Cureline,Breast invasive carcinoma,Breast
+A6IB,PG,Montefiore Medical Center,Uterine Corpus Endometrial Carcinoma,Uterine
+A4YV,D7,Greater Poland Cancer Center,Stomach adenocarcinoma,Stomach
+7851,BR,Asterand,Stomach adenocarcinoma,Stomach
+7953,86,Asterand,Lung adenocarcinoma,Lung
+7661,44,Christiana Healthcare,Lung adenocarcinoma,Lung
+8213,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+A47B,44,Christiana Healthcare,Lung adenocarcinoma,Lung
+A0VI,BS,University of Hawaii,Uterine Corpus Endometrial Carcinoma,Uterine
+A27K,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+A6ZI,SJ,Albert Einstein Medical Center,Uterine Corpus Endometrial Carcinoma,Uterine
+6829,91,ABS - IUPUI,Lung adenocarcinoma,Lung
+A3I9,AJ,International Genomics Conosrtium,Uterine Corpus Endometrial Carcinoma,Uterine
+7784,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A187,BG,University of Pittsburgh,Uterine Corpus Endometrial Carcinoma,Uterine
+A228,E9,Asterand,Breast invasive carcinoma,Breast
+A4AG,J2,ABS - Lahey Clinic,Lung adenocarcinoma,Lung
+A71Z,M7,University of North Carolina,Prostate adenocarcinoma,Prostate
+4514,49,Johns Hopkins,Lung adenocarcinoma,Lung
+A5EH,AC,International Genomics Consortium,Breast invasive carcinoma,Breast
+A5UP,E9,Asterand,Breast invasive carcinoma,Breast
+A574,E2,Roswell Park,Breast invasive carcinoma,Breast
+A1HE,C8,ILSBio,Breast invasive carcinoma,Breast
+6744,49,Johns Hopkins,Lung adenocarcinoma,Lung
+A0DV,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A1HN,C8,ILSBio,Breast invasive carcinoma,Breast
+A47G,44,Christiana Healthcare,Lung adenocarcinoma,Lung
+A7SZ,LL,Candler,Breast invasive carcinoma,Breast
+A8P5,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+AARR,49,Johns Hopkins,Lung adenocarcinoma,Lung
+A88O,VN,NCI Urologic Oncology Branch,Prostate adenocarcinoma,Prostate
+5930,50,University of Pittsburgh,Lung adenocarcinoma,Lung
+A54X,E9,Asterand,Breast invasive carcinoma,Breast
+8279,86,Asterand,Lung adenocarcinoma,Lung
+A1XQ,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+8468,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A05O,AP,MSKCC,Uterine Corpus Endometrial Carcinoma,Uterine
+7979,69,Washington University - Cleveland Clinic,Lung adenocarcinoma,Lung
+AB27,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A129,AO,MSKCC,Breast invasive carcinoma,Breast
+A4E4,LQ,Gundersen Lutheran Health System,Breast invasive carcinoma,Breast
+7125,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+7158,78,Prince Charles Hospital,Lung adenocarcinoma,Lung
+A1CK,AX,Gynecologic Oncology Group,Uterine Corpus Endometrial Carcinoma,Uterine
+8663,IN,University of Pittsburgh,Stomach adenocarcinoma,Stomach
+A0RX,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A0BF,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A4S3,A2,Walter Reed,Breast invasive carcinoma,Breast
+A0B9,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A8CP,J9,Melbourne Health,Prostate adenocarcinoma,Prostate
+A46I,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+7328,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+7078,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+8486,BR,Asterand,Stomach adenocarcinoma,Stomach
+A0JG,AO,MSKCC,Breast invasive carcinoma,Breast
+A24N,AR,Mayo,Breast invasive carcinoma,Breast
+A6FP,LL,Candler,Breast invasive carcinoma,Breast
+A1NW,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+A0ZN,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+8366,BR,Asterand,Stomach adenocarcinoma,Stomach
+5577,D7,Greater Poland Cancer Center,Stomach adenocarcinoma,Stomach
+A0WZ,B6,Duke,Breast invasive carcinoma,Breast
+A06L,AX,Gynecologic Oncology Group,Uterine Corpus Endometrial Carcinoma,Uterine
+A4MI,CD,ILSBio,Stomach adenocarcinoma,Stomach
+A6IX,AC,International Genomics Consortium,Breast invasive carcinoma,Breast
+A65M,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+6332,G9,Roswell Park,Prostate adenocarcinoma,Prostate
+A4YY,D7,Greater Poland Cancer Center,Stomach adenocarcinoma,Stomach
+A1MZ,B5,Duke,Uterine Corpus Endometrial Carcinoma,Uterine
+A2KY,DF,Ontario Institute for Cancer Research,Uterine Corpus Endometrial Carcinoma,Uterine
+A1AS,AR,Mayo,Breast invasive carcinoma,Breast
+8402,62,Thoraxklinik at University Hospital Heidelberg,Lung adenocarcinoma,Lung
+A8IA,KK,MD Anderson Cancer Center,Prostate adenocarcinoma,Prostate
+8459,50,University of Pittsburgh,Lung adenocarcinoma,Lung
+A4YP,NJ,Washington University - Rush University,Lung adenocarcinoma,Lung
+A0DG,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+7031,75,Ontario Institute for Cancer Research (OICR),Lung adenocarcinoma,Lung
+AA12,S3,Albert Einstein Medical Center,Breast invasive carcinoma,Breast
+A1P7,EW,University of Miami,Breast invasive carcinoma,Breast
+A7FE,KC,Cornell Medical College,Prostate adenocarcinoma,Prostate
+A03N,AO,MSKCC,Breast invasive carcinoma,Breast
+A15X,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+8297,BR,Asterand,Stomach adenocarcinoma,Stomach
+A5IZ,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A8I7,KK,MD Anderson Cancer Center,Prostate adenocarcinoma,Prostate
+6801,BR,Asterand,Stomach adenocarcinoma,Stomach
+A9LS,ZG,University Medical Center Hamburg-Eppendorf,Prostate adenocarcinoma,Prostate
+A1DK,AP,MSKCC,Uterine Corpus Endometrial Carcinoma,Uterine
+A0V4,BS,University of Hawaii,Uterine Corpus Endometrial Carcinoma,Uterine
+A2D6,FI,Washington University,Uterine Corpus Endometrial Carcinoma,Uterine
+A4JO,93,Washington University - St. Louis,Lung adenocarcinoma,Lung
+A105,E2,Roswell Park,Breast invasive carcinoma,Breast
+A2JS,E9,Asterand,Breast invasive carcinoma,Breast
+A1NU,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+A3W7,AC,International Genomics Consortium,Breast invasive carcinoma,Breast
+A1XA,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+A1NX,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+A0SQ,A1,UCSF,Breast invasive carcinoma,Breast
+7148,78,Prince Charles Hospital,Lung adenocarcinoma,Lung
+7330,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A4G6,HU,National Cancer Center Korea,Stomach adenocarcinoma,Stomach
+A1KI,B6,Duke,Breast invasive carcinoma,Breast
+5789,CH,Indivumed,Prostate adenocarcinoma,Prostate
+A1KQ,AO,MSKCC,Breast invasive carcinoma,Breast
+A4J4,BR,Asterand,Stomach adenocarcinoma,Stomach
+A3GI,AX,Gynecologic Oncology Group,Uterine Corpus Endometrial Carcinoma,Uterine
+8619,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+7166,78,Prince Charles Hospital,Lung adenocarcinoma,Lung
+8176,97,Washington University - NYU,Lung adenocarcinoma,Lung
+A40B,B6,Duke,Breast invasive carcinoma,Breast
+A1KO,AO,MSKCC,Breast invasive carcinoma,Breast
+A10F,E2,Roswell Park,Breast invasive carcinoma,Breast
+6361,G9,Roswell Park,Prostate adenocarcinoma,Prostate
+6353,G9,Roswell Park,Prostate adenocarcinoma,Prostate
+A15K,E2,Roswell Park,Breast invasive carcinoma,Breast
+A2P5,E2,Roswell Park,Breast invasive carcinoma,Breast
+A4SA,A7,Christiana Healthcare,Breast invasive carcinoma,Breast
+A0WW,B6,Duke,Breast invasive carcinoma,Breast
+5775,64,Fox Chase,Lung adenocarcinoma,Lung
+A2KU,DF,Ontario Institute for Cancer Research,Uterine Corpus Endometrial Carcinoma,Uterine
+A9TM,FP,International Genomics Consortium,Stomach adenocarcinoma,Stomach
+6520,D7,Greater Poland Cancer Center,Stomach adenocarcinoma,Stomach
+A1XM,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+A0DP,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A8L9,E6,Roswell Park,Uterine Corpus Endometrial Carcinoma,Uterine
+A11N,B5,Duke,Uterine Corpus Endometrial Carcinoma,Uterine
+A2B8,AC,International Genomics Consortium,Breast invasive carcinoma,Breast
+A0LF,AP,MSKCC,Uterine Corpus Endometrial Carcinoma,Uterine
+A6E1,KK,MD Anderson Cancer Center,Prostate adenocarcinoma,Prostate
+A4VK,95,Washington University - Emory,Lung adenocarcinoma,Lung
+A3EK,AJ,International Genomics Conosrtium,Uterine Corpus Endometrial Carcinoma,Uterine
+A9L9,ZG,University Medical Center Hamburg-Eppendorf,Prostate adenocarcinoma,Prostate
+7197,BR,Asterand,Stomach adenocarcinoma,Stomach
+6777,44,Christiana Healthcare,Lung adenocarcinoma,Lung
+A87D,VP,Washington University,Prostate adenocarcinoma,Prostate
+A3BI,AJ,International Genomics Conosrtium,Uterine Corpus Endometrial Carcinoma,Uterine
+A1IO,E2,Roswell Park,Breast invasive carcinoma,Breast
+A9G8,2E,University of Kansas Medical Center,Uterine Corpus Endometrial Carcinoma,Uterine
+A244,E9,Asterand,Breast invasive carcinoma,Breast
+7171,HI,Fox Chase,Prostate adenocarcinoma,Prostate
+A2H5,AX,Gynecologic Oncology Group,Uterine Corpus Endometrial Carcinoma,Uterine
+A0W1,BG,University of Pittsburgh,Uterine Corpus Endometrial Carcinoma,Uterine
+A1IL,E2,Roswell Park,Breast invasive carcinoma,Breast
+A4AD,J2,ABS - Lahey Clinic,Lung adenocarcinoma,Lung
+7670,44,Christiana Healthcare,Lung adenocarcinoma,Lung
+A8PU,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+A1M0,E6,Roswell Park,Uterine Corpus Endometrial Carcinoma,Uterine
+A1HG,C8,ILSBio,Breast invasive carcinoma,Breast
+A91E,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+A0SM,A1,UCSF,Breast invasive carcinoma,Breast
+A83H,XJ,University of Kansas,Prostate adenocarcinoma,Prostate
+A26L,BK,Christiana Healthcare,Uterine Corpus Endometrial Carcinoma,Uterine
+A3FH,B5,Duke,Uterine Corpus Endometrial Carcinoma,Uterine
+6761,49,Johns Hopkins,Lung adenocarcinoma,Lung
+A3G7,AX,Gynecologic Oncology Group,Uterine Corpus Endometrial Carcinoma,Uterine
+A1OV,EW,University of Miami,Breast invasive carcinoma,Breast
+A48C,CD,ILSBio,Stomach adenocarcinoma,Stomach
+A0X7,B6,Duke,Breast invasive carcinoma,Breast
+A7NU,IN,University of Pittsburgh,Stomach adenocarcinoma,Stomach
+A17R,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+A67L,J4,ABS - Lahey Clinic,Prostate adenocarcinoma,Prostate
+A0X5,B6,Duke,Breast invasive carcinoma,Breast
+7995,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A8PP,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+A1AY,AR,Mayo,Breast invasive carcinoma,Breast
+A8N9,RD,Peter MacCallum Cancer Center,Stomach adenocarcinoma,Stomach
+A55R,NJ,Washington University - Rush University,Lung adenocarcinoma,Lung
+7726,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+7724,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A2BM,AC,International Genomics Consortium,Breast invasive carcinoma,Breast
+A11U,B5,Duke,Uterine Corpus Endometrial Carcinoma,Uterine
+A4T4,MP,Washington University - Mayo Clinic,Lung adenocarcinoma,Lung
+7911,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+6453,BR,Asterand,Stomach adenocarcinoma,Stomach
+7230,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+A425,A7,Christiana Healthcare,Breast invasive carcinoma,Breast
+A65D,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+8485,BR,Asterand,Stomach adenocarcinoma,Stomach
+A1EY,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+8381,BR,Asterand,Stomach adenocarcinoma,Stomach
+A2P6,E2,Roswell Park,Breast invasive carcinoma,Breast
+8620,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+8662,78,Prince Charles Hospital,Lung adenocarcinoma,Lung
+A4M2,97,Washington University - NYU,Lung adenocarcinoma,Lung
+A0RO,B6,Duke,Breast invasive carcinoma,Breast
+A22D,E9,Asterand,Breast invasive carcinoma,Breast
+A8WV,V1,University of California San Francisco,Prostate adenocarcinoma,Prostate
+AAIW,XK,Mayo Clinic Arizona,Prostate adenocarcinoma,Prostate
+A6ZG,S3,Albert Einstein Medical Center,Breast invasive carcinoma,Breast
+A8IJ,KK,MD Anderson Cancer Center,Prostate adenocarcinoma,Prostate
+A9TE,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+A5NB,HF,Ontario Institute for Cancer Research (OICR),Stomach adenocarcinoma,Stomach
+A6AS,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+A490,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A1XT,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+A3DH,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+5720,CG,Indivumed,Stomach adenocarcinoma,Stomach
+5772,CH,Indivumed,Prostate adenocarcinoma,Prostate
+A8E3,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+A0U5,BS,University of Hawaii,Uterine Corpus Endometrial Carcinoma,Uterine
+A1C3,DI,MD Anderson,Uterine Corpus Endometrial Carcinoma,Uterine
+A5C7,MP,Washington University - Mayo Clinic,Lung adenocarcinoma,Lung
+A1P8,EW,University of Miami,Breast invasive carcinoma,Breast
+7944,95,Washington University - Emory,Lung adenocarcinoma,Lung
+A83L,J4,ABS - Lahey Clinic,Prostate adenocarcinoma,Prostate
+A1PF,EW,University of Miami,Breast invasive carcinoma,Breast
+7817,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+A4RY,A2,Walter Reed,Breast invasive carcinoma,Breast
+A075,A8,Indivumed,Breast invasive carcinoma,Breast
+A91U,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+A3XT,A2,Walter Reed,Breast invasive carcinoma,Breast
+A1JP,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+A1Y7,EO,University Health Network,Uterine Corpus Endometrial Carcinoma,Uterine
+A4D0,86,Asterand,Lung adenocarcinoma,Lung
+A1PB,EW,University of Miami,Breast invasive carcinoma,Breast
+A229,E9,Asterand,Breast invasive carcinoma,Breast
+A922,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+7717,BR,Asterand,Stomach adenocarcinoma,Stomach
+A0TQ,AR,Mayo,Breast invasive carcinoma,Breast
+8398,62,Thoraxklinik at University Hospital Heidelberg,Lung adenocarcinoma,Lung
+7281,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A1NF,E9,Asterand,Breast invasive carcinoma,Breast
+A2AE,BG,University of Pittsburgh,Uterine Corpus Endometrial Carcinoma,Uterine
+8533,CD,ILSBio,Stomach adenocarcinoma,Stomach
+A3FX,AX,Gynecologic Oncology Group,Uterine Corpus Endometrial Carcinoma,Uterine
+A453,BR,Asterand,Stomach adenocarcinoma,Stomach
+6981,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A923,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+A16I,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+A1J6,EW,University of Miami,Breast invasive carcinoma,Breast
+A3W4,KP,British Columbia Cancer Agency,Uterine Corpus Endometrial Carcinoma,Uterine
+A666,MX,MSKCC,Stomach adenocarcinoma,Stomach
+A2G0,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+5643,44,Christiana Healthcare,Lung adenocarcinoma,Lung
+A1J8,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+A6VW,A7,Christiana Healthcare,Breast invasive carcinoma,Breast
+A4ZE,AC,International Genomics Consortium,Breast invasive carcinoma,Breast
+A8DU,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+A1XF,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+A0YC,A2,Walter Reed,Breast invasive carcinoma,Breast
+AAR3,49,Johns Hopkins,Lung adenocarcinoma,Lung
+AB1V,IN,University of Pittsburgh,Stomach adenocarcinoma,Stomach
+8384,BR,Asterand,Stomach adenocarcinoma,Stomach
+A9WJ,YL,PROCURE Biobank,Prostate adenocarcinoma,Prostate
+A27E,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+7714,86,Asterand,Lung adenocarcinoma,Lung
+4676,73,Roswell Park,Lung adenocarcinoma,Lung
+5146,75,Ontario Institute for Cancer Research (OICR),Lung adenocarcinoma,Lung
+A9QA,5T,Holy Cross,Breast invasive carcinoma,Breast
+A13F,A7,Christiana Healthcare,Breast invasive carcinoma,Breast
+7633,78,Prince Charles Hospital,Lung adenocarcinoma,Lung
+A6RO,IN,University of Pittsburgh,Stomach adenocarcinoma,Stomach
+8260,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+A0VT,BG,University of Pittsburgh,Uterine Corpus Endometrial Carcinoma,Uterine
+A0RS,B6,Duke,Breast invasive carcinoma,Breast
+8122,EQ,Christiana Healthcare,Stomach adenocarcinoma,Stomach
+A9ZK,V1,University of California San Francisco,Prostate adenocarcinoma,Prostate
+A0WQ,BS,University of Hawaii,Uterine Corpus Endometrial Carcinoma,Uterine
+6820,D7,Greater Poland Cancer Center,Stomach adenocarcinoma,Stomach
+6597,50,University of Pittsburgh,Lung adenocarcinoma,Lung
+A0VZ,BG,University of Pittsburgh,Uterine Corpus Endometrial Carcinoma,Uterine
+A9WH,YL,PROCURE Biobank,Prostate adenocarcinoma,Prostate
+A1KP,AO,MSKCC,Breast invasive carcinoma,Breast
+A227,E9,Asterand,Breast invasive carcinoma,Breast
+5734,CG,Indivumed,Stomach adenocarcinoma,Stomach
+5508,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A8SP,YL,PROCURE Biobank,Prostate adenocarcinoma,Prostate
+A0TP,AR,Mayo,Breast invasive carcinoma,Breast
+A27R,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+A0JE,AO,MSKCC,Breast invasive carcinoma,Breast
+A0EN,A2,Walter Reed,Breast invasive carcinoma,Breast
+A89A,XX,Spectrum Health,Breast invasive carcinoma,Breast
+A0YD,A2,Walter Reed,Breast invasive carcinoma,Breast
+A3G1,AX,Gynecologic Oncology Group,Uterine Corpus Endometrial Carcinoma,Uterine
+8494,95,Washington University - Emory,Lung adenocarcinoma,Lung
+A0H3,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A2QL,AJ,International Genomics Conosrtium,Uterine Corpus Endometrial Carcinoma,Uterine
+A0SN,A1,UCSF,Breast invasive carcinoma,Breast
+A1JK,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+8373,BR,Asterand,Stomach adenocarcinoma,Stomach
+A0SV,A2,Walter Reed,Breast invasive carcinoma,Breast
+A1IX,EW,University of Miami,Breast invasive carcinoma,Breast
+6968,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A3LP,A5,Cedars Sinai,Uterine Corpus Endometrial Carcinoma,Uterine
+A3ZX,B6,Duke,Breast invasive carcinoma,Breast
+A470,62,Thoraxklinik at University Hospital Heidelberg,Lung adenocarcinoma,Lung
+A0XV,AN,Cureline,Breast invasive carcinoma,Breast
+A16B,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+A576,E2,Roswell Park,Breast invasive carcinoma,Breast
+A22X,EO,University Health Network,Uterine Corpus Endometrial Carcinoma,Uterine
+5778,64,Fox Chase,Lung adenocarcinoma,Lung
+A4IV,BR,Asterand,Stomach adenocarcinoma,Stomach
+A44F,38,UNC,Lung adenocarcinoma,Lung
+7789,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+7737,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+6362,G9,Roswell Park,Prostate adenocarcinoma,Prostate
+A1PH,EW,University of Miami,Breast invasive carcinoma,Breast
+8363,BR,Asterand,Stomach adenocarcinoma,Stomach
+5521,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A631,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+7168,HI,Fox Chase,Prostate adenocarcinoma,Prostate
+A722,M7,University of North Carolina,Prostate adenocarcinoma,Prostate
+A9WY,YL,PROCURE Biobank,Prostate adenocarcinoma,Prostate
+A8NB,RD,Peter MacCallum Cancer Center,Stomach adenocarcinoma,Stomach
+AALJ,3C,Columbia University,Breast invasive carcinoma,Breast
+2665,44,Christiana Healthcare,Lung adenocarcinoma,Lung
+A1AV,AR,Mayo,Breast invasive carcinoma,Breast
+8258,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+A222,BG,University of Pittsburgh,Uterine Corpus Endometrial Carcinoma,Uterine
+A487,CD,ILSBio,Stomach adenocarcinoma,Stomach
+8060,BR,Asterand,Stomach adenocarcinoma,Stomach
+A2LE,AR,Mayo,Breast invasive carcinoma,Breast
+A9OA,V1,University of California San Francisco,Prostate adenocarcinoma,Prostate
+6774,44,Christiana Healthcare,Lung adenocarcinoma,Lung
+A7B4,KK,MD Anderson Cancer Center,Prostate adenocarcinoma,Prostate
+A8E0,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+A6VQ,OL,University of Chicago,Breast invasive carcinoma,Breast
+A1ES,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A8MJ,V1,University of California San Francisco,Prostate adenocarcinoma,Prostate
+6496,G9,Roswell Park,Prostate adenocarcinoma,Prostate
+8530,CD,ILSBio,Stomach adenocarcinoma,Stomach
+A1JC,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+A6EV,D7,Greater Poland Cancer Center,Stomach adenocarcinoma,Stomach
+A8CX,FP,International Genomics Consortium,Stomach adenocarcinoma,Stomach
+6848,91,ABS - IUPUI,Lung adenocarcinoma,Lung
+A9Z7,V1,University of California San Francisco,Prostate adenocarcinoma,Prostate
+A48X,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A9O7,V1,University of California San Francisco,Prostate adenocarcinoma,Prostate
+5944,50,University of Pittsburgh,Lung adenocarcinoma,Lung
+A26W,C8,ILSBio,Breast invasive carcinoma,Breast
+A24S,AR,Mayo,Breast invasive carcinoma,Breast
+A8SK,YL,PROCURE Biobank,Prostate adenocarcinoma,Prostate
+5509,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+4390,05,Indivumed,Lung adenocarcinoma,Lung
+7159,78,Prince Charles Hospital,Lung adenocarcinoma,Lung
+A11L,B5,Duke,Uterine Corpus Endometrial Carcinoma,Uterine
+4631,38,UNC,Lung adenocarcinoma,Lung
+A8OR,AC,International Genomics Consortium,Breast invasive carcinoma,Breast
+A1IN,E2,Roswell Park,Breast invasive carcinoma,Breast
+A8F5,LL,Candler,Breast invasive carcinoma,Breast
+A8S9,YL,PROCURE Biobank,Prostate adenocarcinoma,Prostate
+A1J9,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+A0LS,AP,MSKCC,Uterine Corpus Endometrial Carcinoma,Uterine
+A8VX,2A,Memorial Sloan Kettering Cancer Center,Prostate adenocarcinoma,Prostate
+A10C,E2,Roswell Park,Breast invasive carcinoma,Breast
+8253,69,Washington University - Cleveland Clinic,Lung adenocarcinoma,Lung
+A4RW,A2,Walter Reed,Breast invasive carcinoma,Breast
+A7W6,LD,Hartford Hospital,Breast invasive carcinoma,Breast
+7211,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+8033,99,Washington University - Alabama,Lung adenocarcinoma,Lung
+7145,78,Prince Charles Hospital,Lung adenocarcinoma,Lung
+A3B1,EO,University Health Network,Uterine Corpus Endometrial Carcinoma,Uterine
+A0YK,A2,Walter Reed,Breast invasive carcinoma,Breast
+A14N,E2,Roswell Park,Breast invasive carcinoma,Breast
+8296,BR,Asterand,Stomach adenocarcinoma,Stomach
+A278,C8,ILSBio,Breast invasive carcinoma,Breast
+A1R0,E9,Asterand,Breast invasive carcinoma,Breast
+8686,BR,Asterand,Stomach adenocarcinoma,Stomach
+A4KR,EY,University of North Carolina,Uterine Corpus Endometrial Carcinoma,Uterine
+6528,D7,Greater Poland Cancer Center,Stomach adenocarcinoma,Stomach
+A2DK,GM,MD Anderson,Breast invasive carcinoma,Breast
+A1LG,E2,Roswell Park,Breast invasive carcinoma,Breast
+6987,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+5051,50,University of Pittsburgh,Lung adenocarcinoma,Lung
+A245,E9,Asterand,Breast invasive carcinoma,Breast
+A5OD,B5,Duke,Uterine Corpus Endometrial Carcinoma,Uterine
+A0IK,B6,Duke,Breast invasive carcinoma,Breast
+A7AY,KK,MD Anderson Cancer Center,Prostate adenocarcinoma,Prostate
+A409,B6,Duke,Breast invasive carcinoma,Breast
+A73U,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+8216,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+A1FN,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A169,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+A0BA,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A0RV,B6,Duke,Breast invasive carcinoma,Breast
+4433,05,Indivumed,Lung adenocarcinoma,Lung
+A15J,E2,Roswell Park,Breast invasive carcinoma,Breast
+8588,BR,Asterand,Stomach adenocarcinoma,Stomach
+A2G7,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+A11H,B5,Duke,Uterine Corpus Endometrial Carcinoma,Uterine
+A1DH,AP,MSKCC,Uterine Corpus Endometrial Carcinoma,Uterine
+A3QP,AC,International Genomics Consortium,Breast invasive carcinoma,Breast
+A723,M7,University of North Carolina,Prostate adenocarcinoma,Prostate
+A62V,AC,International Genomics Consortium,Breast invasive carcinoma,Breast
+A3EW,BG,University of Pittsburgh,Uterine Corpus Endometrial Carcinoma,Uterine
+8120,44,Christiana Healthcare,Lung adenocarcinoma,Lung
+AAJT,XK,Mayo Clinic Arizona,Prostate adenocarcinoma,Prostate
+A8LZ,PL,Institute of Human Virology Nigeria,Breast invasive carcinoma,Breast
+8073,86,Asterand,Lung adenocarcinoma,Lung
+A1AZ,E2,Roswell Park,Breast invasive carcinoma,Breast
+A4T8,MP,Washington University - Mayo Clinic,Lung adenocarcinoma,Lung
+A1JU,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+A0SO,A1,UCSF,Breast invasive carcinoma,Breast
+8513,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A4IY,BR,Asterand,Stomach adenocarcinoma,Stomach
+AA6D,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+A0WX,B6,Duke,Breast invasive carcinoma,Breast
+7808,IN,University of Pittsburgh,Stomach adenocarcinoma,Stomach
+A4YX,D7,Greater Poland Cancer Center,Stomach adenocarcinoma,Stomach
+A125,AO,MSKCC,Breast invasive carcinoma,Breast
+A0RG,B6,Duke,Breast invasive carcinoma,Breast
+A8HO,YL,PROCURE Biobank,Prostate adenocarcinoma,Prostate
+A4TC,MP,Washington University - Mayo Clinic,Lung adenocarcinoma,Lung
+A9OT,V1,University of California San Francisco,Prostate adenocarcinoma,Prostate
+A1AI,AR,Mayo,Breast invasive carcinoma,Breast
+A725,M7,University of North Carolina,Prostate adenocarcinoma,Prostate
+A3L0,EO,University Health Network,Uterine Corpus Endometrial Carcinoma,Uterine
+A1LH,E2,Roswell Park,Breast invasive carcinoma,Breast
+A13B,BK,Christiana Healthcare,Uterine Corpus Endometrial Carcinoma,Uterine
+7458,99,Washington University - Alabama,Lung adenocarcinoma,Lung
+A15V,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+6366,G9,Roswell Park,Prostate adenocarcinoma,Prostate
+A4H3,HU,National Cancer Center Korea,Stomach adenocarcinoma,Stomach
+A8PE,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+A0H7,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+5503,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A0RP,B6,Duke,Breast invasive carcinoma,Breast
+A4MG,CD,ILSBio,Stomach adenocarcinoma,Stomach
+A8N1,RD,Peter MacCallum Cancer Center,Stomach adenocarcinoma,Stomach
+A924,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+A2DA,GM,MD Anderson,Breast invasive carcinoma,Breast
+A1X7,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+AAIR,XK,Mayo Clinic Arizona,Prostate adenocarcinoma,Prostate
+8591,BR,Asterand,Stomach adenocarcinoma,Stomach
+A2EX,FI,Washington University,Uterine Corpus Endometrial Carcinoma,Uterine
+A4DF,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A2KR,DF,Ontario Institute for Cancer Research,Uterine Corpus Endometrial Carcinoma,Uterine
+A0GQ,A5,Cedars Sinai,Uterine Corpus Endometrial Carcinoma,Uterine
+A6AN,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+AB28,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A8I9,KK,MD Anderson Cancer Center,Prostate adenocarcinoma,Prostate
+8204,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A4ZV,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+A54N,AQ,UNC,Breast invasive carcinoma,Breast
+7764,69,Washington University - Cleveland Clinic,Lung adenocarcinoma,Lung
+7075,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+A7B1,KK,MD Anderson Cancer Center,Prostate adenocarcinoma,Prostate
+A5DC,PE,Fox Chase,Breast invasive carcinoma,Breast
+6354,G9,Roswell Park,Prostate adenocarcinoma,Prostate
+A5OB,FC,Asterand,Prostate adenocarcinoma,Prostate
+A5OE,B5,Duke,Uterine Corpus Endometrial Carcinoma,Uterine
+A8IC,KK,MD Anderson Cancer Center,Prostate adenocarcinoma,Prostate
+A9LM,ZG,University Medical Center Hamburg-Eppendorf,Prostate adenocarcinoma,Prostate
+6363,G9,Roswell Park,Prostate adenocarcinoma,Prostate
+A0SF,A1,UCSF,Breast invasive carcinoma,Breast
+A2FF,AC,International Genomics Consortium,Breast invasive carcinoma,Breast
+A26I,A7,Christiana Healthcare,Breast invasive carcinoma,Breast
+5936,50,University of Pittsburgh,Lung adenocarcinoma,Lung
+8589,BR,Asterand,Stomach adenocarcinoma,Stomach
+A8WN,V1,University of California San Francisco,Prostate adenocarcinoma,Prostate
+A748,D7,Greater Poland Cancer Center,Stomach adenocarcinoma,Stomach
+A1NS,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+A0XO,AN,Cureline,Breast invasive carcinoma,Breast
+A3DA,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+5515,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A8CL,J9,Melbourne Health,Prostate adenocarcinoma,Prostate
+A5OC,B5,Duke,Uterine Corpus Endometrial Carcinoma,Uterine
+8610,HU,National Cancer Center Korea,Stomach adenocarcinoma,Stomach
+8210,FP,International Genomics Consortium,Stomach adenocarcinoma,Stomach
+A6F7,KB,University Health Network; Toronto,Stomach adenocarcinoma,Stomach
+5769,CH,Indivumed,Prostate adenocarcinoma,Prostate
+A4E6,L4,Gundersen Lutheran Health System,Lung adenocarcinoma,Lung
+A22R,EO,University Health Network,Uterine Corpus Endometrial Carcinoma,Uterine
+A8PM,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+A4H4,HU,National Cancer Center Korea,Stomach adenocarcinoma,Stomach
+A2LM,AR,Mayo,Breast invasive carcinoma,Breast
+6454,BR,Asterand,Stomach adenocarcinoma,Stomach
+A8IM,KK,MD Anderson Cancer Center,Prostate adenocarcinoma,Prostate
+AA6I,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+7169,HI,Fox Chase,Prostate adenocarcinoma,Prostate
+A46E,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+5738,CH,Indivumed,Prostate adenocarcinoma,Prostate
+A1OW,EW,University of Miami,Breast invasive carcinoma,Breast
+A208,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+4490,49,Johns Hopkins,Lung adenocarcinoma,Lung
+6595,50,University of Pittsburgh,Lung adenocarcinoma,Lung
+A1MS,B5,Duke,Uterine Corpus Endometrial Carcinoma,Uterine
+A1N9,E9,Asterand,Breast invasive carcinoma,Breast
+A24P,AR,Mayo,Breast invasive carcinoma,Breast
+A54O,AQ,UNC,Breast invasive carcinoma,Breast
+6371,G9,Roswell Park,Prostate adenocarcinoma,Prostate
+8092,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A720,M7,University of North Carolina,Prostate adenocarcinoma,Prostate
+6384,G9,Roswell Park,Prostate adenocarcinoma,Prostate
+8525,CD,ILSBio,Stomach adenocarcinoma,Stomach
+A8HL,YL,PROCURE Biobank,Prostate adenocarcinoma,Prostate
+6178,38,UNC,Lung adenocarcinoma,Lung
+A7FD,KC,Cornell Medical College,Prostate adenocarcinoma,Prostate
+8690,BR,Asterand,Stomach adenocarcinoma,Stomach
+A3W1,KP,British Columbia Cancer Agency,Uterine Corpus Endometrial Carcinoma,Uterine
+A88P,VN,NCI Urologic Oncology Branch,Prostate adenocarcinoma,Prostate
+5726,CG,Indivumed,Stomach adenocarcinoma,Stomach
+7523,G9,Roswell Park,Prostate adenocarcinoma,Prostate
+7156,78,Prince Charles Hospital,Lung adenocarcinoma,Lung
+A0JB,AO,MSKCC,Breast invasive carcinoma,Breast
+A27I,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+7763,69,Washington University - Cleveland Clinic,Lung adenocarcinoma,Lung
+A0ZV,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+8472,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+6767,49,Johns Hopkins,Lung adenocarcinoma,Lung
+AA1N,VP,Washington University,Prostate adenocarcinoma,Prostate
+A8SW,YJ,Stanford University,Prostate adenocarcinoma,Prostate
+A0LM,AP,MSKCC,Uterine Corpus Endometrial Carcinoma,Uterine
+8575,D7,Greater Poland Cancer Center,Stomach adenocarcinoma,Stomach
+A5Q2,OK,Mount Sinai School of Medicine,Breast invasive carcinoma,Breast
+8574,D7,Greater Poland Cancer Center,Stomach adenocarcinoma,Stomach
+A3Q9,E9,Asterand,Breast invasive carcinoma,Breast
+5719,CG,Indivumed,Stomach adenocarcinoma,Stomach
+A0ZS,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+A2HC,AX,Gynecologic Oncology Group,Uterine Corpus Endometrial Carcinoma,Uterine
+AAJU,XK,Mayo Clinic Arizona,Prostate adenocarcinoma,Prostate
+5746,CH,Indivumed,Prostate adenocarcinoma,Prostate
+A0T9,BS,University of Hawaii,Uterine Corpus Endometrial Carcinoma,Uterine
+A1JF,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+A7VB,AC,International Genomics Consortium,Breast invasive carcinoma,Breast
+A1R6,E9,Asterand,Breast invasive carcinoma,Breast
+5525,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A1GC,EY,University of North Carolina,Uterine Corpus Endometrial Carcinoma,Uterine
+A4DG,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A9LU,ZG,University Medical Center Hamburg-Eppendorf,Prostate adenocarcinoma,Prostate
+6373,G9,Roswell Park,Prostate adenocarcinoma,Prostate
+A0AD,A8,Indivumed,Breast invasive carcinoma,Breast
+A4Z1,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+5774,64,Fox Chase,Lung adenocarcinoma,Lung
+6984,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+7783,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A2FG,AC,International Genomics Consortium,Breast invasive carcinoma,Breast
+5932,50,University of Pittsburgh,Lung adenocarcinoma,Lung
+7782,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A1PC,EW,University of Miami,Breast invasive carcinoma,Breast
+7522,G9,Roswell Park,Prostate adenocarcinoma,Prostate
+A7D5,PG,Montefiore Medical Center,Uterine Corpus Endometrial Carcinoma,Uterine
+A2FW,EW,University of Miami,Breast invasive carcinoma,Breast
+A5QQ,AR,Mayo,Breast invasive carcinoma,Breast
+A48F,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+A72C,F1,UNC,Stomach adenocarcinoma,Stomach
+A17B,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+A1O8,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+AA5R,99,Washington University - Alabama,Lung adenocarcinoma,Lung
+A8E2,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+7707,BR,Asterand,Stomach adenocarcinoma,Stomach
+A18B,BG,University of Pittsburgh,Uterine Corpus Endometrial Carcinoma,Uterine
+A27F,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+A493,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A2JT,E9,Asterand,Breast invasive carcinoma,Breast
+8382,BR,Asterand,Stomach adenocarcinoma,Stomach
+A165,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+A2OQ,EY,University of North Carolina,Uterine Corpus Endometrial Carcinoma,Uterine
+A1LA,E2,Roswell Park,Breast invasive carcinoma,Breast
+A1O5,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+A486,CD,ILSBio,Stomach adenocarcinoma,Stomach
+A97C,OL,University of Chicago,Breast invasive carcinoma,Breast
+A1Y2,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+7331,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A24V,AR,Mayo,Breast invasive carcinoma,Breast
+A8P8,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+A26J,A7,Christiana Healthcare,Breast invasive carcinoma,Breast
+A1JD,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+5518,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+7716,BR,Asterand,Stomach adenocarcinoma,Stomach
+A2CG,EO,University Health Network,Uterine Corpus Endometrial Carcinoma,Uterine
+A8E7,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+A2D9,GM,MD Anderson,Breast invasive carcinoma,Breast
+A16V,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+A1OH,A5,Cedars Sinai,Uterine Corpus Endometrial Carcinoma,Uterine
+A73W,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+A16Q,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+8266,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+A11G,B5,Duke,Uterine Corpus Endometrial Carcinoma,Uterine
+5768,CH,Indivumed,Prostate adenocarcinoma,Prostate
+8512,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+AB44,WT,University of Kansas,Breast invasive carcinoma,Breast
+A7NT,IN,University of Pittsburgh,Stomach adenocarcinoma,Stomach
+8096,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A0AZ,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A1XL,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+A74A,D7,Greater Poland Cancer Center,Stomach adenocarcinoma,Stomach
+A448,F1,UNC,Stomach adenocarcinoma,Stomach
+A9WX,YL,PROCURE Biobank,Prostate adenocarcinoma,Prostate
+8531,CD,ILSBio,Stomach adenocarcinoma,Stomach
+A56Z,E2,Roswell Park,Breast invasive carcinoma,Breast
+A0W4,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+7947,95,Washington University - Emory,Lung adenocarcinoma,Lung
+7167,78,Prince Charles Hospital,Lung adenocarcinoma,Lung
+A2KZ,DF,Ontario Institute for Cancer Research,Uterine Corpus Endometrial Carcinoma,Uterine
+A87K,VP,Washington University,Prostate adenocarcinoma,Prostate
+A5RU,OL,University of Chicago,Breast invasive carcinoma,Breast
+A1X5,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+5748,CH,Indivumed,Prostate adenocarcinoma,Prostate
+A27M,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+A4TJ,MP,Washington University - Mayo Clinic,Lung adenocarcinoma,Lung
+A7AP,KK,MD Anderson Cancer Center,Prostate adenocarcinoma,Prostate
+A8O0,FC,Asterand,Prostate adenocarcinoma,Prostate
+8679,BR,Asterand,Stomach adenocarcinoma,Stomach
+AAMC,MG,BLN - Baylor,Prostate adenocarcinoma,Prostate
+A8CN,J9,Melbourne Health,Prostate adenocarcinoma,Prostate
+A3FA,B5,Duke,Uterine Corpus Endometrial Carcinoma,Uterine
+A3OD,AC,International Genomics Consortium,Breast invasive carcinoma,Breast
+7498,73,Roswell Park,Lung adenocarcinoma,Lung
+A4H5,HU,National Cancer Center Korea,Stomach adenocarcinoma,Stomach
+7738,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+8243,HU,National Cancer Center Korea,Stomach adenocarcinoma,Stomach
+A8SJ,YL,PROCURE Biobank,Prostate adenocarcinoma,Prostate
+A3XY,A2,Walter Reed,Breast invasive carcinoma,Breast
+A2FS,EW,University of Miami,Breast invasive carcinoma,Breast
+A24A,E9,Asterand,Breast invasive carcinoma,Breast
+A8S8,YL,PROCURE Biobank,Prostate adenocarcinoma,Prostate
+A247,E9,Asterand,Breast invasive carcinoma,Breast
+A0XN,AN,Cureline,Breast invasive carcinoma,Breast
+8678,BR,Asterand,Stomach adenocarcinoma,Stomach
+5715,05,Indivumed,Lung adenocarcinoma,Lung
+A88N,VN,NCI Urologic Oncology Branch,Prostate adenocarcinoma,Prostate
+A0CR,A2,Walter Reed,Breast invasive carcinoma,Breast
+A83K,J4,ABS - Lahey Clinic,Prostate adenocarcinoma,Prostate
+5767,CH,Indivumed,Prostate adenocarcinoma,Prostate
+A3KC,A2,Walter Reed,Breast invasive carcinoma,Breast
+A13C,BK,Christiana Healthcare,Uterine Corpus Endometrial Carcinoma,Uterine
+A7VC,AC,International Genomics Consortium,Breast invasive carcinoma,Breast
+A1N6,E9,Asterand,Breast invasive carcinoma,Breast
+A1GK,EY,University of North Carolina,Uterine Corpus Endometrial Carcinoma,Uterine
+A0UA,BS,University of Hawaii,Uterine Corpus Endometrial Carcinoma,Uterine
+A6RN,IN,University of Pittsburgh,Stomach adenocarcinoma,Stomach
+A7F6,KC,Cornell Medical College,Prostate adenocarcinoma,Prostate
+A547,EY,University of North Carolina,Uterine Corpus Endometrial Carcinoma,Uterine
+A3FZ,AX,Gynecologic Oncology Group,Uterine Corpus Endometrial Carcinoma,Uterine
+A44T,BR,Asterand,Stomach adenocarcinoma,Stomach
+A0W3,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A915,PG,Montefiore Medical Center,Uterine Corpus Endometrial Carcinoma,Uterine
+A8VT,2A,Memorial Sloan Kettering Cancer Center,Prostate adenocarcinoma,Prostate
+A0T1,A2,Walter Reed,Breast invasive carcinoma,Breast
+A8D0,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+A6VV,A7,Christiana Healthcare,Breast invasive carcinoma,Breast
+A0SH,A1,UCSF,Breast invasive carcinoma,Breast
+A24U,AR,Mayo,Breast invasive carcinoma,Breast
+A6AL,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+A740,LL,Candler,Breast invasive carcinoma,Breast
+A3BH,AJ,International Genomics Conosrtium,Uterine Corpus Endometrial Carcinoma,Uterine
+8683,BR,Asterand,Stomach adenocarcinoma,Stomach
+A50Y,LL,Candler,Breast invasive carcinoma,Breast
+A5DE,PE,Fox Chase,Breast invasive carcinoma,Breast
+A6EZ,D7,Greater Poland Cancer Center,Stomach adenocarcinoma,Stomach
+A243,E9,Asterand,Breast invasive carcinoma,Breast
+A6ZH,S3,Albert Einstein Medical Center,Breast invasive carcinoma,Breast
+A3XS,A2,Walter Reed,Breast invasive carcinoma,Breast
+A943,VN,NCI Urologic Oncology Branch,Prostate adenocarcinoma,Prostate
+7576,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A1NN,DI,MD Anderson,Uterine Corpus Endometrial Carcinoma,Uterine
+5800,CD,ILSBio,Stomach adenocarcinoma,Stomach
+A1L8,E2,Roswell Park,Breast invasive carcinoma,Breast
+A27L,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+A1XJ,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+8496,91,ABS - IUPUI,Lung adenocarcinoma,Lung
+8369,BR,Asterand,Stomach adenocarcinoma,Stomach
+A7B2,KK,MD Anderson Cancer Center,Prostate adenocarcinoma,Prostate
+A3IY,A7,Christiana Healthcare,Breast invasive carcinoma,Breast
+A7ZR,R5,MD Anderson Cancer Center,Stomach adenocarcinoma,Stomach
+A3LO,A5,Cedars Sinai,Uterine Corpus Endometrial Carcinoma,Uterine
+A9MC,ZG,University Medical Center Hamburg-Eppendorf,Prostate adenocarcinoma,Prostate
+A7B3,KK,MD Anderson Cancer Center,Prostate adenocarcinoma,Prostate
+A1GI,EY,University of North Carolina,Uterine Corpus Endometrial Carcinoma,Uterine
+5939,50,University of Pittsburgh,Lung adenocarcinoma,Lung
+A1AW,AR,Mayo,Breast invasive carcinoma,Breast
+A83F,XJ,University of Kansas,Prostate adenocarcinoma,Prostate
+A8VL,2A,Memorial Sloan Kettering Cancer Center,Prostate adenocarcinoma,Prostate
+A1GS,EY,University of North Carolina,Uterine Corpus Endometrial Carcinoma,Uterine
+A48A,CD,ILSBio,Stomach adenocarcinoma,Stomach
+A215,EY,University of North Carolina,Uterine Corpus Endometrial Carcinoma,Uterine
+A4H8,HU,National Cancer Center Korea,Stomach adenocarcinoma,Stomach
+A1C4,AX,Gynecologic Oncology Group,Uterine Corpus Endometrial Carcinoma,Uterine
+A8CM,J9,Melbourne Health,Prostate adenocarcinoma,Prostate
+A1CC,AX,Gynecologic Oncology Group,Uterine Corpus Endometrial Carcinoma,Uterine
+7115,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A1AL,AR,Mayo,Breast invasive carcinoma,Breast
+A4G3,HU,National Cancer Center Korea,Stomach adenocarcinoma,Stomach
+A7F3,KC,Cornell Medical College,Prostate adenocarcinoma,Prostate
+7954,86,Asterand,Lung adenocarcinoma,Lung
+6590,50,University of Pittsburgh,Lung adenocarcinoma,Lung
+4487,49,Johns Hopkins,Lung adenocarcinoma,Lung
+AAJR,XK,Mayo Clinic Arizona,Prostate adenocarcinoma,Prostate
+A25F,A2,Walter Reed,Breast invasive carcinoma,Breast
+A1X8,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+5946,50,University of Pittsburgh,Lung adenocarcinoma,Lung
+A9OL,V1,University of California San Francisco,Prostate adenocarcinoma,Prostate
+A8IG,KK,MD Anderson Cancer Center,Prostate adenocarcinoma,Prostate
+A573,E2,Roswell Park,Breast invasive carcinoma,Breast
+6369,G9,Roswell Park,Prostate adenocarcinoma,Prostate
+8177,97,Washington University - NYU,Lung adenocarcinoma,Lung
+A128,AO,MSKCC,Breast invasive carcinoma,Breast
+A9L4,ZG,University Medical Center Hamburg-Eppendorf,Prostate adenocarcinoma,Prostate
+A8SL,YL,PROCURE Biobank,Prostate adenocarcinoma,Prostate
+A48Z,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+8673,86,Asterand,Lung adenocarcinoma,Lung
+8259,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+7348,93,Washington University - St. Louis,Lung adenocarcinoma,Lung
+A2LJ,AR,Mayo,Breast invasive carcinoma,Breast
+A67O,J4,ABS - Lahey Clinic,Prostate adenocarcinoma,Prostate
+6339,G9,Roswell Park,Prostate adenocarcinoma,Prostate
+8573,D7,Greater Poland Cancer Center,Stomach adenocarcinoma,Stomach
+A5W2,EY,University of North Carolina,Uterine Corpus Endometrial Carcinoma,Uterine
+A3QA,E9,Asterand,Breast invasive carcinoma,Breast
+A46S,62,Thoraxklinik at University Hospital Heidelberg,Lung adenocarcinoma,Lung
+6594,50,University of Pittsburgh,Lung adenocarcinoma,Lung
+A186,BG,University of Pittsburgh,Uterine Corpus Endometrial Carcinoma,Uterine
+6564,BR,Asterand,Stomach adenocarcinoma,Stomach
+A18A,BG,University of Pittsburgh,Uterine Corpus Endometrial Carcinoma,Uterine
+A0AU,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+7745,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+A8ML,V1,University of California San Francisco,Prostate adenocarcinoma,Prostate
+A1KC,B6,Duke,Breast invasive carcinoma,Breast
+A0RT,B6,Duke,Breast invasive carcinoma,Breast
+8174,97,Washington University - NYU,Lung adenocarcinoma,Lung
+A4PF,BR,Asterand,Stomach adenocarcinoma,Stomach
+A0T5,A2,Walter Reed,Breast invasive carcinoma,Breast
+AAYO,2A,Memorial Sloan Kettering Cancer Center,Prostate adenocarcinoma,Prostate
+8483,BR,Asterand,Stomach adenocarcinoma,Stomach
+5049,50,University of Pittsburgh,Lung adenocarcinoma,Lung
+7143,78,Prince Charles Hospital,Lung adenocarcinoma,Lung
+8081,BR,Asterand,Stomach adenocarcinoma,Stomach
+A1IJ,E2,Roswell Park,Breast invasive carcinoma,Breast
+A22T,EO,University Health Network,Uterine Corpus Endometrial Carcinoma,Uterine
+A5TK,B7,Cureline,Stomach adenocarcinoma,Stomach
+A92D,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+A0YT,A2,Walter Reed,Breast invasive carcinoma,Breast
+A8PQ,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+8526,CD,ILSBio,Stomach adenocarcinoma,Stomach
+A6NU,AJ,International Genomics Conosrtium,Uterine Corpus Endometrial Carcinoma,Uterine
+A42V,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A6RR,IN,University of Pittsburgh,Stomach adenocarcinoma,Stomach
+A23H,AC,International Genomics Consortium,Breast invasive carcinoma,Breast
+A91V,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+7968,IP,ABS - IUPUI,Stomach adenocarcinoma,Stomach
+A1AX,AR,Mayo,Breast invasive carcinoma,Breast
+A3XW,A2,Walter Reed,Breast invasive carcinoma,Breast
+A5XS,AC,International Genomics Consortium,Breast invasive carcinoma,Breast
+A1GR,EY,University of North Carolina,Uterine Corpus Endometrial Carcinoma,Uterine
+A7WK,A5,Cedars Sinai,Uterine Corpus Endometrial Carcinoma,Uterine
+A4GF,HU,National Cancer Center Korea,Stomach adenocarcinoma,Stomach
+A9KY,ZG,University Medical Center Hamburg-Eppendorf,Prostate adenocarcinoma,Prostate
+6743,49,Johns Hopkins,Lung adenocarcinoma,Lung
+A1XB,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+AALI,3C,Columbia University,Breast invasive carcinoma,Breast
+A254,AR,Mayo,Breast invasive carcinoma,Breast
+A9WI,YL,PROCURE Biobank,Prostate adenocarcinoma,Prostate
+A67Q,J4,ABS - Lahey Clinic,Prostate adenocarcinoma,Prostate
+6673,50,University of Pittsburgh,Lung adenocarcinoma,Lung
+4632,38,UNC,Lung adenocarcinoma,Lung
+8179,97,Washington University - NYU,Lung adenocarcinoma,Lung
+A6FQ,LL,Candler,Breast invasive carcinoma,Breast
+A2KN,DF,Ontario Institute for Cancer Research,Uterine Corpus Endometrial Carcinoma,Uterine
+A0ZQ,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+8668,86,Asterand,Lung adenocarcinoma,Lung
+6851,86,Asterand,Lung adenocarcinoma,Lung
+A24W,AR,Mayo,Breast invasive carcinoma,Breast
+A9WL,YL,PROCURE Biobank,Prostate adenocarcinoma,Prostate
+A6E0,KK,MD Anderson Cancer Center,Prostate adenocarcinoma,Prostate
+A6SA,EW,University of Miami,Breast invasive carcinoma,Breast
+A0VV,BG,University of Pittsburgh,Uterine Corpus Endometrial Carcinoma,Uterine
+7791,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+7941,97,Washington University - NYU,Lung adenocarcinoma,Lung
+A6W3,BK,Christiana Healthcare,Uterine Corpus Endometrial Carcinoma,Uterine
+A1GD,EY,University of North Carolina,Uterine Corpus Endometrial Carcinoma,Uterine
+A10E,E2,Roswell Park,Breast invasive carcinoma,Breast
+A2LN,AR,Mayo,Breast invasive carcinoma,Breast
+8358,86,Asterand,Lung adenocarcinoma,Lung
+A8X3,V1,University of California San Francisco,Prostate adenocarcinoma,Prostate
+A7FA,KC,Cornell Medical College,Prostate adenocarcinoma,Prostate
+8677,BR,Asterand,Stomach adenocarcinoma,Stomach
+A3JQ,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+7994,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+AATV,J4,ABS - Lahey Clinic,Prostate adenocarcinoma,Prostate
+A1EW,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+7624,53,University of Miami,Lung adenocarcinoma,Lung
+7703,BR,Asterand,Stomach adenocarcinoma,Stomach
+A67M,J4,ABS - Lahey Clinic,Prostate adenocarcinoma,Prostate
+A0X4,B6,Duke,Breast invasive carcinoma,Breast
+A8SA,YL,PROCURE Biobank,Prostate adenocarcinoma,Prostate
+6527,D7,Greater Poland Cancer Center,Stomach adenocarcinoma,Stomach
+5429,05,Indivumed,Lung adenocarcinoma,Lung
+A0AW,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A7NG,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+6725,71,ILSBio,Lung adenocarcinoma,Lung
+AAR9,49,Johns Hopkins,Lung adenocarcinoma,Lung
+6591,50,University of Pittsburgh,Lung adenocarcinoma,Lung
+5542,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+8368,BR,Asterand,Stomach adenocarcinoma,Stomach
+A878,VP,Washington University,Prostate adenocarcinoma,Prostate
+A721,M7,University of North Carolina,Prostate adenocarcinoma,Prostate
+A8VV,2A,Memorial Sloan Kettering Cancer Center,Prostate adenocarcinoma,Prostate
+A167,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+A1O0,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+A88Q,VN,NCI Urologic Oncology Branch,Prostate adenocarcinoma,Prostate
+A1P5,EW,University of Miami,Breast invasive carcinoma,Breast
+7317,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+6982,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A1Y0,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+A0T7,A2,Walter Reed,Breast invasive carcinoma,Breast
+A2LH,AR,Mayo,Breast invasive carcinoma,Breast
+A1AR,AR,Mayo,Breast invasive carcinoma,Breast
+A4JQ,93,Washington University - St. Louis,Lung adenocarcinoma,Lung
+5530,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+6980,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+6343,G9,Roswell Park,Prostate adenocarcinoma,Prostate
+6356,G9,Roswell Park,Prostate adenocarcinoma,Prostate
+7233,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+8194,J2,ABS - Lahey Clinic,Lung adenocarcinoma,Lung
+A24O,AR,Mayo,Breast invasive carcinoma,Breast
+A83I,J4,ABS - Lahey Clinic,Prostate adenocarcinoma,Prostate
+A6IP,QU,Harvard Beth Israel,Prostate adenocarcinoma,Prostate
+A46G,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A26H,A7,Christiana Healthcare,Breast invasive carcinoma,Breast
+A1L6,E2,Roswell Park,Breast invasive carcinoma,Breast
+A27T,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+A3XV,A2,Walter Reed,Breast invasive carcinoma,Breast
+A1F0,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A8I8,KK,MD Anderson Cancer Center,Prostate adenocarcinoma,Prostate
+A4G8,HU,National Cancer Center Korea,Stomach adenocarcinoma,Stomach
+A0DD,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A8TT,TP,Maine Medical Center,Prostate adenocarcinoma,Prostate
+A22S,EO,University Health Network,Uterine Corpus Endometrial Carcinoma,Uterine
+A46U,62,Thoraxklinik at University Hospital Heidelberg,Lung adenocarcinoma,Lung
+A8SO,YL,PROCURE Biobank,Prostate adenocarcinoma,Prostate
+A1GO,EY,University of North Carolina,Uterine Corpus Endometrial Carcinoma,Uterine
+6836,91,ABS - IUPUI,Lung adenocarcinoma,Lung
+5799,CD,ILSBio,Stomach adenocarcinoma,Stomach
+A27P,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+A5D8,OL,University of Chicago,Breast invasive carcinoma,Breast
+4405,05,Indivumed,Lung adenocarcinoma,Lung
+5496,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A4J1,BR,Asterand,Stomach adenocarcinoma,Stomach
+8284,BR,Asterand,Stomach adenocarcinoma,Stomach
+A2L0,DF,Ontario Institute for Cancer Research,Uterine Corpus Endometrial Carcinoma,Uterine
+A2P9,E6,Roswell Park,Uterine Corpus Endometrial Carcinoma,Uterine
+8640,78,Prince Charles Hospital,Lung adenocarcinoma,Lung
+A27V,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+A1OZ,EW,University of Miami,Breast invasive carcinoma,Breast
+7574,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A9N3,ZG,University Medical Center Hamburg-Eppendorf,Prostate adenocarcinoma,Prostate
+6986,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+5501,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A11J,B5,Duke,Uterine Corpus Endometrial Carcinoma,Uterine
+A1XZ,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+8510,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A6EX,D7,Greater Poland Cancer Center,Stomach adenocarcinoma,Stomach
+A8DZ,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+A1CA,AX,Gynecologic Oncology Group,Uterine Corpus Endometrial Carcinoma,Uterine
+8397,62,Thoraxklinik at University Hospital Heidelberg,Lung adenocarcinoma,Lung
+A25A,A2,Walter Reed,Breast invasive carcinoma,Breast
+7510,G9,Roswell Park,Prostate adenocarcinoma,Prostate
+A1KN,B6,Duke,Breast invasive carcinoma,Breast
+A2P8,E6,Roswell Park,Uterine Corpus Endometrial Carcinoma,Uterine
+A1XC,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+2666,44,Christiana Healthcare,Lung adenocarcinoma,Lung
+A8WW,V1,University of California San Francisco,Prostate adenocarcinoma,Prostate
+A8W3,2A,Memorial Sloan Kettering Cancer Center,Prostate adenocarcinoma,Prostate
+A8IB,KK,MD Anderson Cancer Center,Prostate adenocarcinoma,Prostate
+A3W0,KP,British Columbia Cancer Agency,Uterine Corpus Endometrial Carcinoma,Uterine
+A1MV,B5,Duke,Uterine Corpus Endometrial Carcinoma,Uterine
+7659,44,Christiana Healthcare,Lung adenocarcinoma,Lung
+A2IO,AX,Gynecologic Oncology Group,Uterine Corpus Endometrial Carcinoma,Uterine
+A25C,A2,Walter Reed,Breast invasive carcinoma,Breast
+A4GY,HU,National Cancer Center Korea,Stomach adenocarcinoma,Stomach
+5941,50,University of Pittsburgh,Lung adenocarcinoma,Lung
+8295,BR,Asterand,Stomach adenocarcinoma,Stomach
+A1E1,AP,MSKCC,Uterine Corpus Endometrial Carcinoma,Uterine
+A3QQ,AC,International Genomics Consortium,Breast invasive carcinoma,Breast
+A8TV,TP,Maine Medical Center,Prostate adenocarcinoma,Prostate
+A1R2,E9,Asterand,Breast invasive carcinoma,Breast
+A1FX,A2,Walter Reed,Breast invasive carcinoma,Breast
+8087,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+7669,44,Christiana Healthcare,Lung adenocarcinoma,Lung
+A87C,VP,Washington University,Prostate adenocarcinoma,Prostate
+A1X9,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+A3KX,EO,University Health Network,Uterine Corpus Endometrial Carcinoma,Uterine
+A0JT,B5,Duke,Uterine Corpus Endometrial Carcinoma,Uterine
+A9Z8,V1,University of California San Francisco,Prostate adenocarcinoma,Prostate
+A0CC,BK,Christiana Healthcare,Uterine Corpus Endometrial Carcinoma,Uterine
+A3Y0,A2,Walter Reed,Breast invasive carcinoma,Breast
+6526,D7,Greater Poland Cancer Center,Stomach adenocarcinoma,Stomach
+A47A,44,Christiana Healthcare,Lung adenocarcinoma,Lung
+A9ZR,V1,University of California San Francisco,Prostate adenocarcinoma,Prostate
+4488,49,Johns Hopkins,Lung adenocarcinoma,Lung
+6779,44,Christiana Healthcare,Lung adenocarcinoma,Lung
+5717,CG,Indivumed,Stomach adenocarcinoma,Stomach
+7231,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+A3J0,A7,Christiana Healthcare,Breast invasive carcinoma,Breast
+A0DK,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A66P,OL,University of Chicago,Breast invasive carcinoma,Breast
+A2QM,AJ,International Genomics Conosrtium,Uterine Corpus Endometrial Carcinoma,Uterine
+A0A6,A8,Indivumed,Breast invasive carcinoma,Breast
+A5S0,OL,University of Chicago,Breast invasive carcinoma,Breast
+A13G,A7,Christiana Healthcare,Breast invasive carcinoma,Breast
+7170,HI,Fox Chase,Prostate adenocarcinoma,Prostate
+A5FL,E9,Asterand,Breast invasive carcinoma,Breast
+6707,BR,Asterand,Stomach adenocarcinoma,Stomach
+A8HQ,C8,ILSBio,Breast invasive carcinoma,Breast
+A3PV,FI,Washington University,Uterine Corpus Endometrial Carcinoma,Uterine
+A0EU,A2,Walter Reed,Breast invasive carcinoma,Breast
+A15Z,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+7133,HF,Ontario Institute for Cancer Research (OICR),Stomach adenocarcinoma,Stomach
+A204,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A4BV,KC,Cornell Medical College,Prostate adenocarcinoma,Prostate
+A6AQ,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+A46P,62,Thoraxklinik at University Hospital Heidelberg,Lung adenocarcinoma,Lung
+A7EB,SW,Global Bioclinical-Moldova,Stomach adenocarcinoma,Stomach
+7701,86,Asterand,Lung adenocarcinoma,Lung
+A4GT,HU,National Cancer Center Korea,Stomach adenocarcinoma,Stomach
+A5RW,OL,University of Chicago,Breast invasive carcinoma,Breast
+A4T7,MP,Washington University - Mayo Clinic,Lung adenocarcinoma,Lung
+A1DR,AP,MSKCC,Uterine Corpus Endometrial Carcinoma,Uterine
+A408,B6,Duke,Breast invasive carcinoma,Breast
+A65E,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+8080,BR,Asterand,Stomach adenocarcinoma,Stomach
+AAR4,49,Johns Hopkins,Lung adenocarcinoma,Lung
+7553,97,Washington University - NYU,Lung adenocarcinoma,Lung
+A3HN,AC,International Genomics Consortium,Breast invasive carcinoma,Breast
+A25E,A2,Walter Reed,Breast invasive carcinoma,Breast
+7672,44,Christiana Healthcare,Lung adenocarcinoma,Lung
+A67R,J4,ABS - Lahey Clinic,Prostate adenocarcinoma,Prostate
+7213,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+A13D,A7,Christiana Healthcare,Breast invasive carcinoma,Breast
+6378,G9,Roswell Park,Prostate adenocarcinoma,Prostate
+A1HI,C8,ILSBio,Breast invasive carcinoma,Breast
+AA6B,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+A1GM,EY,University of North Carolina,Uterine Corpus Endometrial Carcinoma,Uterine
+5771,CH,Indivumed,Prostate adenocarcinoma,Prostate
+A4GQ,HU,National Cancer Center Korea,Stomach adenocarcinoma,Stomach
+A0SW,A2,Walter Reed,Breast invasive carcinoma,Breast
+A9OQ,V1,University of California San Francisco,Prostate adenocarcinoma,Prostate
+A4SD,A7,Christiana Healthcare,Breast invasive carcinoma,Breast
+A8PF,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+A8N4,RD,Peter MacCallum Cancer Center,Stomach adenocarcinoma,Stomach
+7562,95,Washington University - Emory,Lung adenocarcinoma,Lung
+A59Z,KK,MD Anderson Cancer Center,Prostate adenocarcinoma,Prostate
+A23G,AC,International Genomics Consortium,Breast invasive carcinoma,Breast
+A2EY,FI,Washington University,Uterine Corpus Endometrial Carcinoma,Uterine
+5519,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A03U,AO,MSKCC,Breast invasive carcinoma,Breast
+8372,BR,Asterand,Stomach adenocarcinoma,Stomach
+7916,FP,International Genomics Consortium,Stomach adenocarcinoma,Stomach
+7742,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+A0HK,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A6HX,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+5531,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A1IK,E2,Roswell Park,Breast invasive carcinoma,Breast
+A4QL,BR,Asterand,Stomach adenocarcinoma,Stomach
+8206,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+7937,97,Washington University - NYU,Lung adenocarcinoma,Lung
+A5DA,OL,University of Chicago,Breast invasive carcinoma,Breast
+7030,75,Ontario Institute for Cancer Research (OICR),Lung adenocarcinoma,Lung
+A1LZ,E6,Roswell Park,Uterine Corpus Endometrial Carcinoma,Uterine
+7284,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A3FD,B5,Duke,Uterine Corpus Endometrial Carcinoma,Uterine
+5935,50,University of Pittsburgh,Lung adenocarcinoma,Lung
+A1AP,AR,Mayo,Breast invasive carcinoma,Breast
+A0DH,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A54A,EY,University of North Carolina,Uterine Corpus Endometrial Carcinoma,Uterine
+8524,CD,ILSBio,Stomach adenocarcinoma,Stomach
+A24K,AR,Mayo,Breast invasive carcinoma,Breast
+5803,CD,ILSBio,Stomach adenocarcinoma,Stomach
+6972,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A2HR,H5,Medical College of Georgia,Uterine Corpus Endometrial Carcinoma,Uterine
+A1RE,E9,Asterand,Breast invasive carcinoma,Breast
+A2KV,DF,Ontario Institute for Cancer Research,Uterine Corpus Endometrial Carcinoma,Uterine
+A4M5,97,Washington University - NYU,Lung adenocarcinoma,Lung
+A66H,OL,University of Chicago,Breast invasive carcinoma,Breast
+A0XS,AN,Cureline,Breast invasive carcinoma,Breast
+A8VO,2A,Memorial Sloan Kettering Cancer Center,Prostate adenocarcinoma,Prostate
+A3OL,AJ,International Genomics Conosrtium,Uterine Corpus Endometrial Carcinoma,Uterine
+A1R3,E9,Asterand,Breast invasive carcinoma,Breast
+A1G4,A2,Walter Reed,Breast invasive carcinoma,Breast
+A1MX,B5,Duke,Uterine Corpus Endometrial Carcinoma,Uterine
+A8W1,2A,Memorial Sloan Kettering Cancer Center,Prostate adenocarcinoma,Prostate
+A0T4,A2,Walter Reed,Breast invasive carcinoma,Breast
+A2FV,EW,University of Miami,Breast invasive carcinoma,Breast
+A0GY,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+8487,BR,Asterand,Stomach adenocarcinoma,Stomach
+A6RS,IN,University of Pittsburgh,Stomach adenocarcinoma,Stomach
+A66K,OL,University of Chicago,Breast invasive carcinoma,Breast
+A46B,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A8IL,KK,MD Anderson Cancer Center,Prostate adenocarcinoma,Prostate
+5499,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A0SP,A1,UCSF,Breast invasive carcinoma,Breast
+7775,H9,ABS - IUPUI,Prostate adenocarcinoma,Prostate
+A7BW,RD,Peter MacCallum Cancer Center,Stomach adenocarcinoma,Stomach
+A4YI,NJ,Washington University - Rush University,Lung adenocarcinoma,Lung
+A1MW,B5,Duke,Uterine Corpus Endometrial Carcinoma,Uterine
+A52B,J9,Melbourne Health,Prostate adenocarcinoma,Prostate
+A1CI,AX,Gynecologic Oncology Group,Uterine Corpus Endometrial Carcinoma,Uterine
+8529,CD,ILSBio,Stomach adenocarcinoma,Stomach
+AA6F,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+8578,D7,Greater Poland Cancer Center,Stomach adenocarcinoma,Stomach
+A7NR,IN,University of Pittsburgh,Stomach adenocarcinoma,Stomach
+A1G0,A2,Walter Reed,Breast invasive carcinoma,Breast
+7793,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A3FW,AX,Gynecologic Oncology Group,Uterine Corpus Endometrial Carcinoma,Uterine
+A0CT,A2,Walter Reed,Breast invasive carcinoma,Breast
+A24L,AR,Mayo,Breast invasive carcinoma,Breast
+8535,CD,ILSBio,Stomach adenocarcinoma,Stomach
+8547,97,Washington University - NYU,Lung adenocarcinoma,Lung
+8208,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A0ZU,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+A1HJ,C8,ILSBio,Breast invasive carcinoma,Breast
+A1N8,E9,Asterand,Breast invasive carcinoma,Breast
+A0W5,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+1681,64,Fox Chase,Lung adenocarcinoma,Lung
+5718,CG,Indivumed,Stomach adenocarcinoma,Stomach
+A1PD,EW,University of Miami,Breast invasive carcinoma,Breast
+A1AN,AR,Mayo,Breast invasive carcinoma,Breast
+A62X,AC,International Genomics Consortium,Breast invasive carcinoma,Breast
+A9OH,V1,University of California San Francisco,Prostate adenocarcinoma,Prostate
+A83M,J4,ABS - Lahey Clinic,Prostate adenocarcinoma,Prostate
+A1NJ,EC,Asterand,Uterine Corpus Endometrial Carcinoma,Uterine
+A67S,J4,ABS - Lahey Clinic,Prostate adenocarcinoma,Prostate
+6347,G9,Roswell Park,Prostate adenocarcinoma,Prostate
+5607,80,Ontario Institute for Cancer Research (OICR)/Ottawa,Lung adenocarcinoma,Lung
+A91W,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+A27A,C8,ILSBio,Breast invasive carcinoma,Breast
+5516,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A0JL,AO,MSKCC,Breast invasive carcinoma,Breast
+A3U0,EW,University of Miami,Breast invasive carcinoma,Breast
+A91Q,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+AA6J,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+2656,44,Christiana Healthcare,Lung adenocarcinoma,Lung
+A3AV,EO,University Health Network,Uterine Corpus Endometrial Carcinoma,Uterine
+A6E2,KK,MD Anderson Cancer Center,Prostate adenocarcinoma,Prostate
+6494,G9,Roswell Park,Prostate adenocarcinoma,Prostate
+A456,86,Asterand,Lung adenocarcinoma,Lung
+A0H0,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A1B1,E2,Roswell Park,Breast invasive carcinoma,Breast
+A2DN,GM,MD Anderson,Breast invasive carcinoma,Breast
+5765,CH,Indivumed,Prostate adenocarcinoma,Prostate
+5750,CH,Indivumed,Prostate adenocarcinoma,Prostate
+8660,78,Prince Charles Hospital,Lung adenocarcinoma,Lung
+A11R,B5,Duke,Uterine Corpus Endometrial Carcinoma,Uterine
+A16D,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+6745,49,Johns Hopkins,Lung adenocarcinoma,Lung
+A401,B6,Duke,Breast invasive carcinoma,Breast
+A109,E2,Roswell Park,Breast invasive carcinoma,Breast
+A1JA,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+A252,AR,Mayo,Breast invasive carcinoma,Breast
+A1LI,E2,Roswell Park,Breast invasive carcinoma,Breast
+A8CK,J9,Melbourne Health,Prostate adenocarcinoma,Prostate
+A2H7,AX,Gynecologic Oncology Group,Uterine Corpus Endometrial Carcinoma,Uterine
+A94O,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+A570,E2,Roswell Park,Breast invasive carcinoma,Breast
+7957,BR,Asterand,Stomach adenocarcinoma,Stomach
+A8PC,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+AA6K,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+A4SV,MP,Washington University - Mayo Clinic,Lung adenocarcinoma,Lung
+7080,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+6452,BR,Asterand,Stomach adenocarcinoma,Stomach
+A4QI,BR,Asterand,Stomach adenocarcinoma,Stomach
+6211,75,Ontario Institute for Cancer Research (OICR),Lung adenocarcinoma,Lung
+7765,69,Washington University - Cleveland Clinic,Lung adenocarcinoma,Lung
+AAYU,2A,Memorial Sloan Kettering Cancer Center,Prostate adenocarcinoma,Prostate
+A1NZ,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+8264,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+A0WY,B6,Duke,Breast invasive carcinoma,Breast
+8056,86,Asterand,Lung adenocarcinoma,Lung
+A12B,AO,MSKCC,Breast invasive carcinoma,Breast
+8032,99,Washington University - Alabama,Lung adenocarcinoma,Lung
+A0C3,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A8KS,X4,Institute for Medical Research,Prostate adenocarcinoma,Prostate
+A90C,5B,Medical College of Wisconsin,Uterine Corpus Endometrial Carcinoma,Uterine
+5498,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A3RF,A7,Christiana Healthcare,Breast invasive carcinoma,Breast
+A8MF,V1,University of California San Francisco,Prostate adenocarcinoma,Prostate
+A3X8,E9,Asterand,Breast invasive carcinoma,Breast
+5781,64,Fox Chase,Lung adenocarcinoma,Lung
+A0DI,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+7752,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+5497,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A0HX,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+6329,G9,Roswell Park,Prostate adenocarcinoma,Prostate
+A8IH,KK,MD Anderson Cancer Center,Prostate adenocarcinoma,Prostate
+6712,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+5752,CH,Indivumed,Prostate adenocarcinoma,Prostate
+7973,69,Washington University - Cleveland Clinic,Lung adenocarcinoma,Lung
+A6VO,OL,University of Chicago,Breast invasive carcinoma,Breast
+A2QJ,AC,International Genomics Consortium,Breast invasive carcinoma,Breast
+A8I4,KK,MD Anderson Cancer Center,Prostate adenocarcinoma,Prostate
+7525,G9,Roswell Park,Prostate adenocarcinoma,Prostate
+8460,50,University of Pittsburgh,Lung adenocarcinoma,Lung
+A1B5,E2,Roswell Park,Breast invasive carcinoma,Breast
+A8SB,YL,PROCURE Biobank,Prostate adenocarcinoma,Prostate
+A1EV,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+6498,G9,Roswell Park,Prostate adenocarcinoma,Prostate
+A0E2,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A93J,KB,University Health Network; Toronto,Stomach adenocarcinoma,Stomach
+A1BY,DI,MD Anderson,Uterine Corpus Endometrial Carcinoma,Uterine
+A5TN,B7,Cureline,Stomach adenocarcinoma,Stomach
+A0IZ,AX,Gynecologic Oncology Group,Uterine Corpus Endometrial Carcinoma,Uterine
+8257,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+5721,CG,Indivumed,Stomach adenocarcinoma,Stomach
+5764,CH,Indivumed,Prostate adenocarcinoma,Prostate
+A7NH,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A1P4,EW,University of Miami,Breast invasive carcinoma,Breast
+7961,FC,Asterand,Prostate adenocarcinoma,Prostate
+A3F9,B5,Duke,Uterine Corpus Endometrial Carcinoma,Uterine
+A0XW,AN,Cureline,Breast invasive carcinoma,Breast
+A91Z,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+A3NW,GM,MD Anderson,Breast invasive carcinoma,Breast
+A0RI,B6,Duke,Breast invasive carcinoma,Breast
+7537,78,Prince Charles Hospital,Lung adenocarcinoma,Lung
+A16E,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+A0K8,B5,Duke,Uterine Corpus Endometrial Carcinoma,Uterine
+A4N5,MN,BLN - Baylor,Lung adenocarcinoma,Lung
+A1NY,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+A22E,E9,Asterand,Breast invasive carcinoma,Breast
+A17T,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+A0Y5,AQ,UNC,Breast invasive carcinoma,Breast
+A9L5,ZG,University Medical Center Hamburg-Eppendorf,Prostate adenocarcinoma,Prostate
+A3NF,AJ,International Genomics Conosrtium,Uterine Corpus Endometrial Carcinoma,Uterine
+A04H,AQ,UNC,Breast invasive carcinoma,Breast
+A0DS,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A42U,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+8514,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A8DV,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+7903,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A4GD,HU,National Cancer Center Korea,Stomach adenocarcinoma,Stomach
+A1MR,B5,Duke,Uterine Corpus Endometrial Carcinoma,Uterine
+AA17,S3,Albert Einstein Medical Center,Breast invasive carcinoma,Breast
+5791,CH,Indivumed,Prostate adenocarcinoma,Prostate
+A1LE,E2,Roswell Park,Breast invasive carcinoma,Breast
+6875,F1,UNC,Stomach adenocarcinoma,Stomach
+A0J0,AX,Gynecologic Oncology Group,Uterine Corpus Endometrial Carcinoma,Uterine
+A1GP,EY,University of North Carolina,Uterine Corpus Endometrial Carcinoma,Uterine
+A0T2,A2,Walter Reed,Breast invasive carcinoma,Breast
+A3W3,KP,British Columbia Cancer Agency,Uterine Corpus Endometrial Carcinoma,Uterine
+A1JH,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+A1PA,EW,University of Miami,Breast invasive carcinoma,Breast
+A3S1,B5,Duke,Uterine Corpus Endometrial Carcinoma,Uterine
+A24Q,AR,Mayo,Breast invasive carcinoma,Breast
+A6E7,KK,MD Anderson Cancer Center,Prostate adenocarcinoma,Prostate
+A3GB,AX,Gynecologic Oncology Group,Uterine Corpus Endometrial Carcinoma,Uterine
+A65J,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A6JA,SL,St. Joseph's Hospital AZ,Uterine Corpus Endometrial Carcinoma,Uterine
+A59X,KK,MD Anderson Cancer Center,Prostate adenocarcinoma,Prostate
+AAT0,5L,University of Sao Paulo,Breast invasive carcinoma,Breast
+A9L6,ZG,University Medical Center Hamburg-Eppendorf,Prostate adenocarcinoma,Prostate
+5423,05,Indivumed,Lung adenocarcinoma,Lung
+A88R,VN,NCI Urologic Oncology Branch,Prostate adenocarcinoma,Prostate
+A3EM,AJ,International Genomics Conosrtium,Uterine Corpus Endometrial Carcinoma,Uterine
+A059,AP,MSKCC,Uterine Corpus Endometrial Carcinoma,Uterine
+A1XK,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+A6VR,OL,University of Chicago,Breast invasive carcinoma,Breast
+A56D,A7,Christiana Healthcare,Breast invasive carcinoma,Breast
+A7U7,AQ,UNC,Breast invasive carcinoma,Breast
+A4RX,A2,Walter Reed,Breast invasive carcinoma,Breast
+A8PH,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+5044,50,University of Pittsburgh,Lung adenocarcinoma,Lung
+AAJA,XK,Mayo Clinic Arizona,Prostate adenocarcinoma,Prostate
+A1RG,E9,Asterand,Breast invasive carcinoma,Breast
+A1GV,EY,University of North Carolina,Uterine Corpus Endometrial Carcinoma,Uterine
+A1GF,EY,University of North Carolina,Uterine Corpus Endometrial Carcinoma,Uterine
+8362,BR,Asterand,Stomach adenocarcinoma,Stomach
+8453,69,Washington University - Cleveland Clinic,Lung adenocarcinoma,Lung
+A1JB,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+A5QM,AR,Mayo,Breast invasive carcinoma,Breast
+8078,BR,Asterand,Stomach adenocarcinoma,Stomach
+AA68,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+A168,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+A5UJ,MX,MSKCC,Stomach adenocarcinoma,Stomach
+7722,BR,Asterand,Stomach adenocarcinoma,Stomach
+A2DD,GM,MD Anderson,Breast invasive carcinoma,Breast
+A1GQ,EY,University of North Carolina,Uterine Corpus Endometrial Carcinoma,Uterine
+AB41,WT,University of Kansas,Breast invasive carcinoma,Breast
+6499,G9,Roswell Park,Prostate adenocarcinoma,Prostate
+8249,HU,National Cancer Center Korea,Stomach adenocarcinoma,Stomach
+4679,67,St Joseph's Medical Center (MD),Lung adenocarcinoma,Lung
+A2OP,EY,University of North Carolina,Uterine Corpus Endometrial Carcinoma,Uterine
+A1RF,E9,Asterand,Breast invasive carcinoma,Breast
+AAR2,49,Johns Hopkins,Lung adenocarcinoma,Lung
+A6ZJ,SJ,Albert Einstein Medical Center,Uterine Corpus Endometrial Carcinoma,Uterine
+8172,97,Washington University - NYU,Lung adenocarcinoma,Lung
+A3IZ,A7,Christiana Healthcare,Breast invasive carcinoma,Breast
+A0RE,B6,Duke,Breast invasive carcinoma,Breast
+A8JR,XA,University of Minnesota,Prostate adenocarcinoma,Prostate
+8238,HU,National Cancer Center Korea,Stomach adenocarcinoma,Stomach
+A26E,A7,Christiana Healthcare,Breast invasive carcinoma,Breast
+A8IK,KK,MD Anderson Cancer Center,Prostate adenocarcinoma,Prostate
+A1EN,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A4EZ,53,University of Miami,Lung adenocarcinoma,Lung
+A1J2,EW,University of Miami,Breast invasive carcinoma,Breast
+A4P8,86,Asterand,Lung adenocarcinoma,Lung
+A1XS,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+A8SI,YL,PROCURE Biobank,Prostate adenocarcinoma,Prostate
+A8OK,TK,Global BioClinical - Georgia,Prostate adenocarcinoma,Prostate
+A66O,OL,University of Chicago,Breast invasive carcinoma,Breast
+A9QF,LD,Hartford Hospital,Breast invasive carcinoma,Breast
+A928,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+A1JE,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+A16J,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+A7T0,LL,Candler,Breast invasive carcinoma,Breast
+A17H,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+A0JI,AO,MSKCC,Breast invasive carcinoma,Breast
+A27B,C8,ILSBio,Breast invasive carcinoma,Breast
+6216,67,St Joseph's Medical Center (MD),Lung adenocarcinoma,Lung
+A2CH,EO,University Health Network,Uterine Corpus Endometrial Carcinoma,Uterine
+A24M,AR,Mayo,Breast invasive carcinoma,Breast
+A4SO,EQ,Christiana Healthcare,Stomach adenocarcinoma,Stomach
+8380,BR,Asterand,Stomach adenocarcinoma,Stomach
+A7BS,RD,Peter MacCallum Cancer Center,Stomach adenocarcinoma,Stomach
+8280,86,Asterand,Lung adenocarcinoma,Lung
+A12E,AO,MSKCC,Breast invasive carcinoma,Breast
+8077,BR,Asterand,Stomach adenocarcinoma,Stomach
+A5QN,AR,Mayo,Breast invasive carcinoma,Breast
+A1HM,C8,ILSBio,Breast invasive carcinoma,Breast
+8511,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+5908,83,CHI-Penrose Colorado,Lung adenocarcinoma,Lung
+6379,G9,Roswell Park,Prostate adenocarcinoma,Prostate
+A5TI,B7,Cureline,Stomach adenocarcinoma,Stomach
+A210,EY,University of North Carolina,Uterine Corpus Endometrial Carcinoma,Uterine
+A4VP,95,Washington University - Emory,Lung adenocarcinoma,Lung
+A4SF,A7,Christiana Healthcare,Breast invasive carcinoma,Breast
+8067,93,Washington University - St. Louis,Lung adenocarcinoma,Lung
+A27G,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+A9S7,G9,Roswell Park,Prostate adenocarcinoma,Prostate
+8590,BR,Asterand,Stomach adenocarcinoma,Stomach
+A0SB,A1,UCSF,Breast invasive carcinoma,Breast
+A91S,VQ,Barretos Cancer Hospital,Stomach adenocarcinoma,Stomach
+7554,97,Washington University - NYU,Lung adenocarcinoma,Lung
+A8TL,Y6,University of Arizona,Prostate adenocarcinoma,Prostate
+7818,HC,International Genomics Consortium,Prostate adenocarcinoma,Prostate
+7708,FC,Asterand,Prostate adenocarcinoma,Prostate
+8119,44,Christiana Healthcare,Lung adenocarcinoma,Lung
+A1XU,D8,Greater Poland Cancer Center,Breast invasive carcinoma,Breast
+5753,CH,Indivumed,Prostate adenocarcinoma,Prostate
+A83N,J4,ABS - Lahey Clinic,Prostate adenocarcinoma,Prostate
+A0W2,BG,University of Pittsburgh,Uterine Corpus Endometrial Carcinoma,Uterine
+A1F5,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A1FE,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+A4ZD,BK,Christiana Healthcare,Uterine Corpus Endometrial Carcinoma,Uterine
+A0HP,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+5526,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+5494,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+A124,AO,MSKCC,Breast invasive carcinoma,Breast
+A8ID,KK,MD Anderson Cancer Center,Prostate adenocarcinoma,Prostate
+A24X,AR,Mayo,Breast invasive carcinoma,Breast
+A1R7,E9,Asterand,Breast invasive carcinoma,Breast
+A5UO,E9,Asterand,Breast invasive carcinoma,Breast
+8211,FP,International Genomics Consortium,Stomach adenocarcinoma,Stomach
+A6RL,IN,University of Pittsburgh,Stomach adenocarcinoma,Stomach
+7728,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+A8N0,RD,Peter MacCallum Cancer Center,Stomach adenocarcinoma,Stomach
+A8SQ,YL,PROCURE Biobank,Prostate adenocarcinoma,Prostate
+A15W,D1,Mayo Clinic,Uterine Corpus Endometrial Carcinoma,Uterine
+A3XZ,A2,Walter Reed,Breast invasive carcinoma,Breast
+A1IH,E2,Roswell Park,Breast invasive carcinoma,Breast
+8117,44,Christiana Healthcare,Lung adenocarcinoma,Lung
+7910,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+AA1A,S2,Albert Einstein Medical Center,Lung adenocarcinoma,Lung
+A3TM,AC,International Genomics Consortium,Breast invasive carcinoma,Breast
+A4AE,J2,ABS - Lahey Clinic,Lung adenocarcinoma,Lung
+8291,BR,Asterand,Stomach adenocarcinoma,Stomach
+A3BG,AJ,International Genomics Conosrtium,Uterine Corpus Endometrial Carcinoma,Uterine
+5761,CH,Indivumed,Prostate adenocarcinoma,Prostate
+A1KS,AO,MSKCC,Breast invasive carcinoma,Breast
+A4M7,97,Washington University - NYU,Lung adenocarcinoma,Lung
+A9O5,V1,University of California San Francisco,Prostate adenocarcinoma,Prostate
+A3XG,GM,MD Anderson,Breast invasive carcinoma,Breast
+A875,VP,Washington University,Prostate adenocarcinoma,Prostate
+6518,D7,Greater Poland Cancer Center,Stomach adenocarcinoma,Stomach
+8602,HU,National Cancer Center Korea,Stomach adenocarcinoma,Stomach
+A4N1,MN,BLN - Baylor,Lung adenocarcinoma,Lung
+A8FN,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+7797,EJ,University of Pittsburgh,Prostate adenocarcinoma,Prostate
+8244,HU,National Cancer Center Korea,Stomach adenocarcinoma,Stomach
+A6NO,AC,International Genomics Consortium,Breast invasive carcinoma,Breast
+A1N4,E9,Asterand,Breast invasive carcinoma,Breast
+7761,69,Washington University - Cleveland Clinic,Lung adenocarcinoma,Lung
+A747,D7,Greater Poland Cancer Center,Stomach adenocarcinoma,Stomach
+A1IW,EW,University of Miami,Breast invasive carcinoma,Breast
+A0XP,AN,Cureline,Breast invasive carcinoma,Breast
+A3NE,AJ,International Genomics Conosrtium,Uterine Corpus Endometrial Carcinoma,Uterine
+6455,BR,Asterand,Stomach adenocarcinoma,Stomach
+A9RU,E2,Roswell Park,Breast invasive carcinoma,Breast
+A0BM,BH,University of Pittsburgh,Breast invasive carcinoma,Breast
+6971,55,International Genomics Consortium,Lung adenocarcinoma,Lung
+8484,BR,Asterand,Stomach adenocarcinoma,Stomach
